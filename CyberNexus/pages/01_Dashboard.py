@@ -8,7 +8,6 @@ import plotly.express as px
 
 st.set_page_config(
     page_title="CyberNexus",
-    page_icon="🚨",
     layout="wide"
 )
 
@@ -107,7 +106,7 @@ with col4:
 # =====================================================
 
 st.markdown("---")
-st.subheader("📊 CYBER ANALYTICS")
+st.subheader("CYBER ANALYTICS")
 
 left, right = st.columns(2)
 
@@ -331,7 +330,7 @@ st.dataframe(
 st.markdown("---")
 st.markdown("---")
 
-st.subheader("📡 LIVE THREAT FEED")
+st.subheader("LIVE THREAT FEED")
 
 feed = incidents.sort_values(
     "highest_risk",

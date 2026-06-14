@@ -103,7 +103,7 @@ Navigate using the sidebar.
 
 ### Available Modules
 
- SOC Dashboard
+ Dashboard
 
  Investigation Console
 
