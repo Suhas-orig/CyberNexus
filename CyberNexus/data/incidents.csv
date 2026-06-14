@@ -1,0 +1,5988 @@
+user_id,department,privilege_level,total_events,highest_risk,avg_risk,critical_system_count,blast_radius,incident_severity,incident_id,assessment,incident_narrative,executive_action,severity_rank,resource,action,gemini_prompt,ai_report
+USR00000,Executive,user,13,55,35.46153846153846,1,5,MEDIUM,INC-0000,Suspicious Activity,"
+Incident ID: INC-0000
+
+User: USR00000
+Department: Executive
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Summary:
+User generated 13 suspicious events.
+
+Highest observed risk score: 55
+
+Blast Radius: 5
+
+Critical Systems Accessible:
+1
+
+Investigation Recommended.
+",Monitor and validate business justification,2,"['Customer_Vault', 'Data_Lake', 'Email_Archive', 'GL_System', 'File_Share', 'BI_Tool', 'Admin_Console', 'HRIS']","['admin_operation', 'export_data', 'sql_query', 'file_access']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0000
+
+User ID: USR00000
+Department: Executive
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Metrics:
+- Highest Risk Score: 55
+- Blast Radius: 5
+- Critical Systems: 1
+- Suspicious Events: 13
+
+Observed Resources:
+['Customer_Vault', 'Data_Lake', 'Email_Archive', 'GL_System', 'File_Share', 'BI_Tool', 'Admin_Console', 'HRIS']
+
+Observed Actions:
+['admin_operation', 'export_data', 'sql_query', 'file_access']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00001,Compliance,user,19,30,17.05263157894737,0,2,LOW,INC-0001,Suspicious Activity,"
+Incident ID: INC-0001
+
+User: USR00001
+Department: Compliance
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Summary:
+User generated 19 suspicious events.
+
+Highest observed risk score: 30
+
+Blast Radius: 2
+
+Critical Systems Accessible:
+0
+
+Investigation Recommended.
+",No immediate action required,1,"['Admin_Console', 'HRIS', 'File_Share', 'SIEM', 'Customer_Vault', 'Email_Archive', 'GL_System', 'BI_Tool']","['api_call', 'sql_query', 'file_access', 'login', 'export_data', 'admin_operation']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0001
+
+User ID: USR00001
+Department: Compliance
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Metrics:
+- Highest Risk Score: 30
+- Blast Radius: 2
+- Critical Systems: 0
+- Suspicious Events: 19
+
+Observed Resources:
+['Admin_Console', 'HRIS', 'File_Share', 'SIEM', 'Customer_Vault', 'Email_Archive', 'GL_System', 'BI_Tool']
+
+Observed Actions:
+['api_call', 'sql_query', 'file_access', 'login', 'export_data', 'admin_operation']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00002,Sales,service-account,11,51,25.454545454545453,1,6,MEDIUM,INC-0002,Suspicious Activity,"
+Incident ID: INC-0002
+
+User: USR00002
+Department: Sales
+Privilege Level: service-account
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Summary:
+User generated 11 suspicious events.
+
+Highest observed risk score: 51
+
+Blast Radius: 6
+
+Critical Systems Accessible:
+1
+
+Investigation Recommended.
+",Monitor and validate business justification,2,"['File_Share', 'Email_Archive', 'PROD_DB', 'Data_Lake', 'Admin_Console', 'Customer_Vault', 'GL_System']","['api_call', 'sql_query', 'admin_operation', 'login', 'file_access']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0002
+
+User ID: USR00002
+Department: Sales
+Privilege Level: service-account
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Metrics:
+- Highest Risk Score: 51
+- Blast Radius: 6
+- Critical Systems: 1
+- Suspicious Events: 11
+
+Observed Resources:
+['File_Share', 'Email_Archive', 'PROD_DB', 'Data_Lake', 'Admin_Console', 'Customer_Vault', 'GL_System']
+
+Observed Actions:
+['api_call', 'sql_query', 'admin_operation', 'login', 'file_access']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00003,Marketing,user,9,38,26.22222222222222,2,10,MEDIUM,INC-0003,Critical Asset Exposure,"
+Incident ID: INC-0003
+
+User: USR00003
+Department: Marketing
+Privilege Level: user
+
+Assessment: Critical Asset Exposure
+Severity: MEDIUM
+
+Summary:
+User generated 9 suspicious events.
+
+Highest observed risk score: 38
+
+Blast Radius: 10
+
+Critical Systems Accessible:
+2
+
+Investigation Recommended.
+",Monitor and validate business justification,2,"['GL_System', 'PROD_DB', 'Customer_Vault', 'Email_Archive', 'Data_Lake', 'HRIS']","['api_call', 'file_access', 'export_data', 'login']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0003
+
+User ID: USR00003
+Department: Marketing
+Privilege Level: user
+
+Assessment: Critical Asset Exposure
+Severity: MEDIUM
+
+Metrics:
+- Highest Risk Score: 38
+- Blast Radius: 10
+- Critical Systems: 2
+- Suspicious Events: 9
+
+Observed Resources:
+['GL_System', 'PROD_DB', 'Customer_Vault', 'Email_Archive', 'Data_Lake', 'HRIS']
+
+Observed Actions:
+['api_call', 'file_access', 'export_data', 'login']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00004,Marketing,user,7,41,24.0,1,6,MEDIUM,INC-0004,Suspicious Activity,"
+Incident ID: INC-0004
+
+User: USR00004
+Department: Marketing
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Summary:
+User generated 7 suspicious events.
+
+Highest observed risk score: 41
+
+Blast Radius: 6
+
+Critical Systems Accessible:
+1
+
+Investigation Recommended.
+",Monitor and validate business justification,2,"['GL_System', 'Customer_Vault', 'BI_Tool', 'PROD_DB', 'Admin_Console']","['admin_operation', 'file_access', 'api_call', 'export_data']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0004
+
+User ID: USR00004
+Department: Marketing
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Metrics:
+- Highest Risk Score: 41
+- Blast Radius: 6
+- Critical Systems: 1
+- Suspicious Events: 7
+
+Observed Resources:
+['GL_System', 'Customer_Vault', 'BI_Tool', 'PROD_DB', 'Admin_Console']
+
+Observed Actions:
+['admin_operation', 'file_access', 'api_call', 'export_data']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00005,Engineering,user,15,46,35.46666666666667,0,1,LOW,INC-0005,Suspicious Activity,"
+Incident ID: INC-0005
+
+User: USR00005
+Department: Engineering
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Summary:
+User generated 15 suspicious events.
+
+Highest observed risk score: 46
+
+Blast Radius: 1
+
+Critical Systems Accessible:
+0
+
+Investigation Recommended.
+",No immediate action required,1,"['Data_Lake', 'Customer_Vault', 'Admin_Console', 'GL_System', 'PROD_DB', 'Email_Archive', 'HRIS', 'File_Share', 'BI_Tool']","['api_call', 'admin_operation', 'export_data', 'file_access', 'login', 'sql_query']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0005
+
+User ID: USR00005
+Department: Engineering
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Metrics:
+- Highest Risk Score: 46
+- Blast Radius: 1
+- Critical Systems: 0
+- Suspicious Events: 15
+
+Observed Resources:
+['Data_Lake', 'Customer_Vault', 'Admin_Console', 'GL_System', 'PROD_DB', 'Email_Archive', 'HRIS', 'File_Share', 'BI_Tool']
+
+Observed Actions:
+['api_call', 'admin_operation', 'export_data', 'file_access', 'login', 'sql_query']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00006,Legal,power-user,12,52,40.333333333333336,1,9,MEDIUM,INC-0006,Suspicious Activity,"
+Incident ID: INC-0006
+
+User: USR00006
+Department: Legal
+Privilege Level: power-user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Summary:
+User generated 12 suspicious events.
+
+Highest observed risk score: 52
+
+Blast Radius: 9
+
+Critical Systems Accessible:
+1
+
+Investigation Recommended.
+",Monitor and validate business justification,2,"['PROD_DB', 'Email_Archive', 'HRIS', 'Customer_Vault', 'BI_Tool', 'Admin_Console', 'GL_System']","['login', 'api_call', 'sql_query', 'admin_operation', 'file_access']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0006
+
+User ID: USR00006
+Department: Legal
+Privilege Level: power-user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Metrics:
+- Highest Risk Score: 52
+- Blast Radius: 9
+- Critical Systems: 1
+- Suspicious Events: 12
+
+Observed Resources:
+['PROD_DB', 'Email_Archive', 'HRIS', 'Customer_Vault', 'BI_Tool', 'Admin_Console', 'GL_System']
+
+Observed Actions:
+['login', 'api_call', 'sql_query', 'admin_operation', 'file_access']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00007,Operations,user,10,30,22.4,0,2,LOW,INC-0007,Suspicious Activity,"
+Incident ID: INC-0007
+
+User: USR00007
+Department: Operations
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Summary:
+User generated 10 suspicious events.
+
+Highest observed risk score: 30
+
+Blast Radius: 2
+
+Critical Systems Accessible:
+0
+
+Investigation Recommended.
+",No immediate action required,1,"['Data_Lake', 'SIEM', 'HRIS', 'PROD_DB', 'Email_Archive']","['api_call', 'admin_operation', 'file_access', 'export_data']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0007
+
+User ID: USR00007
+Department: Operations
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Metrics:
+- Highest Risk Score: 30
+- Blast Radius: 2
+- Critical Systems: 0
+- Suspicious Events: 10
+
+Observed Resources:
+['Data_Lake', 'SIEM', 'HRIS', 'PROD_DB', 'Email_Archive']
+
+Observed Actions:
+['api_call', 'admin_operation', 'file_access', 'export_data']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00008,Sales,user,14,55,43.357142857142854,2,10,HIGH,INC-0008,Critical Asset Exposure,"
+Incident ID: INC-0008
+
+User: USR00008
+Department: Sales
+Privilege Level: user
+
+Assessment: Critical Asset Exposure
+Severity: HIGH
+
+Summary:
+User generated 14 suspicious events.
+
+Highest observed risk score: 55
+
+Blast Radius: 10
+
+Critical Systems Accessible:
+2
+
+Investigation Recommended.
+",Security team review within 24 hours,3,"['Customer_Vault', 'GL_System', 'SIEM', 'Email_Archive', 'BI_Tool', 'Data_Lake', 'PROD_DB', 'File_Share']","['login', 'api_call', 'export_data', 'sql_query', 'admin_operation', 'file_access']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0008
+
+User ID: USR00008
+Department: Sales
+Privilege Level: user
+
+Assessment: Critical Asset Exposure
+Severity: HIGH
+
+Metrics:
+- Highest Risk Score: 55
+- Blast Radius: 10
+- Critical Systems: 2
+- Suspicious Events: 14
+
+Observed Resources:
+['Customer_Vault', 'GL_System', 'SIEM', 'Email_Archive', 'BI_Tool', 'Data_Lake', 'PROD_DB', 'File_Share']
+
+Observed Actions:
+['login', 'api_call', 'export_data', 'sql_query', 'admin_operation', 'file_access']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00009,Finance,power-user,12,43,29.833333333333332,1,8,MEDIUM,INC-0009,Suspicious Activity,"
+Incident ID: INC-0009
+
+User: USR00009
+Department: Finance
+Privilege Level: power-user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Summary:
+User generated 12 suspicious events.
+
+Highest observed risk score: 43
+
+Blast Radius: 8
+
+Critical Systems Accessible:
+1
+
+Investigation Recommended.
+",Monitor and validate business justification,2,"['PROD_DB', 'BI_Tool', 'GL_System', 'File_Share', 'Customer_Vault', 'Email_Archive']","['sql_query', 'login', 'export_data', 'admin_operation', 'api_call', 'file_access']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0009
+
+User ID: USR00009
+Department: Finance
+Privilege Level: power-user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Metrics:
+- Highest Risk Score: 43
+- Blast Radius: 8
+- Critical Systems: 1
+- Suspicious Events: 12
+
+Observed Resources:
+['PROD_DB', 'BI_Tool', 'GL_System', 'File_Share', 'Customer_Vault', 'Email_Archive']
+
+Observed Actions:
+['sql_query', 'login', 'export_data', 'admin_operation', 'api_call', 'file_access']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00010,Marketing,user,12,45,30.166666666666668,2,10,MEDIUM,INC-0010,Critical Asset Exposure,"
+Incident ID: INC-0010
+
+User: USR00010
+Department: Marketing
+Privilege Level: user
+
+Assessment: Critical Asset Exposure
+Severity: MEDIUM
+
+Summary:
+User generated 12 suspicious events.
+
+Highest observed risk score: 45
+
+Blast Radius: 10
+
+Critical Systems Accessible:
+2
+
+Investigation Recommended.
+",Monitor and validate business justification,2,"['HRIS', 'Admin_Console', 'Email_Archive', 'PROD_DB', 'SIEM', 'Customer_Vault', 'BI_Tool', 'GL_System']","['sql_query', 'admin_operation', 'export_data', 'login', 'file_access']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0010
+
+User ID: USR00010
+Department: Marketing
+Privilege Level: user
+
+Assessment: Critical Asset Exposure
+Severity: MEDIUM
+
+Metrics:
+- Highest Risk Score: 45
+- Blast Radius: 10
+- Critical Systems: 2
+- Suspicious Events: 12
+
+Observed Resources:
+['HRIS', 'Admin_Console', 'Email_Archive', 'PROD_DB', 'SIEM', 'Customer_Vault', 'BI_Tool', 'GL_System']
+
+Observed Actions:
+['sql_query', 'admin_operation', 'export_data', 'login', 'file_access']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00011,Security,user,20,39,20.85,1,5,LOW,INC-0011,Suspicious Activity,"
+Incident ID: INC-0011
+
+User: USR00011
+Department: Security
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Summary:
+User generated 20 suspicious events.
+
+Highest observed risk score: 39
+
+Blast Radius: 5
+
+Critical Systems Accessible:
+1
+
+Investigation Recommended.
+",No immediate action required,1,"['HRIS', 'Email_Archive', 'PROD_DB', 'File_Share', 'Customer_Vault', 'GL_System', 'BI_Tool', 'SIEM', 'Data_Lake', 'Admin_Console']","['sql_query', 'file_access', 'admin_operation', 'export_data', 'login', 'api_call']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0011
+
+User ID: USR00011
+Department: Security
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Metrics:
+- Highest Risk Score: 39
+- Blast Radius: 5
+- Critical Systems: 1
+- Suspicious Events: 20
+
+Observed Resources:
+['HRIS', 'Email_Archive', 'PROD_DB', 'File_Share', 'Customer_Vault', 'GL_System', 'BI_Tool', 'SIEM', 'Data_Lake', 'Admin_Console']
+
+Observed Actions:
+['sql_query', 'file_access', 'admin_operation', 'export_data', 'login', 'api_call']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00012,Operations,service-account,10,26,17.2,1,6,LOW,INC-0012,Suspicious Activity,"
+Incident ID: INC-0012
+
+User: USR00012
+Department: Operations
+Privilege Level: service-account
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Summary:
+User generated 10 suspicious events.
+
+Highest observed risk score: 26
+
+Blast Radius: 6
+
+Critical Systems Accessible:
+1
+
+Investigation Recommended.
+",No immediate action required,1,"['Email_Archive', 'Customer_Vault', 'GL_System', 'Admin_Console', 'Data_Lake', 'HRIS']","['admin_operation', 'sql_query', 'file_access', 'login', 'api_call']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0012
+
+User ID: USR00012
+Department: Operations
+Privilege Level: service-account
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Metrics:
+- Highest Risk Score: 26
+- Blast Radius: 6
+- Critical Systems: 1
+- Suspicious Events: 10
+
+Observed Resources:
+['Email_Archive', 'Customer_Vault', 'GL_System', 'Admin_Console', 'Data_Lake', 'HRIS']
+
+Observed Actions:
+['admin_operation', 'sql_query', 'file_access', 'login', 'api_call']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00013,Sales,user,11,36,26.363636363636363,0,1,LOW,INC-0013,Suspicious Activity,"
+Incident ID: INC-0013
+
+User: USR00013
+Department: Sales
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Summary:
+User generated 11 suspicious events.
+
+Highest observed risk score: 36
+
+Blast Radius: 1
+
+Critical Systems Accessible:
+0
+
+Investigation Recommended.
+",No immediate action required,1,"['SIEM', 'BI_Tool', 'File_Share', 'HRIS', 'Customer_Vault', 'Admin_Console', 'GL_System']","['admin_operation', 'export_data', 'file_access', 'sql_query']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0013
+
+User ID: USR00013
+Department: Sales
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Metrics:
+- Highest Risk Score: 36
+- Blast Radius: 1
+- Critical Systems: 0
+- Suspicious Events: 11
+
+Observed Resources:
+['SIEM', 'BI_Tool', 'File_Share', 'HRIS', 'Customer_Vault', 'Admin_Console', 'GL_System']
+
+Observed Actions:
+['admin_operation', 'export_data', 'file_access', 'sql_query']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00014,Support,user,10,33,22.0,1,5,LOW,INC-0014,Suspicious Activity,"
+Incident ID: INC-0014
+
+User: USR00014
+Department: Support
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Summary:
+User generated 10 suspicious events.
+
+Highest observed risk score: 33
+
+Blast Radius: 5
+
+Critical Systems Accessible:
+1
+
+Investigation Recommended.
+",No immediate action required,1,"['HRIS', 'File_Share', 'GL_System', 'Admin_Console', 'PROD_DB', 'Email_Archive', 'SIEM']","['api_call', 'export_data', 'admin_operation', 'sql_query', 'login', 'file_access']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0014
+
+User ID: USR00014
+Department: Support
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Metrics:
+- Highest Risk Score: 33
+- Blast Radius: 5
+- Critical Systems: 1
+- Suspicious Events: 10
+
+Observed Resources:
+['HRIS', 'File_Share', 'GL_System', 'Admin_Console', 'PROD_DB', 'Email_Archive', 'SIEM']
+
+Observed Actions:
+['api_call', 'export_data', 'admin_operation', 'sql_query', 'login', 'file_access']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00015,Security,admin,11,57,45.90909090909091,3,20,CRITICAL,INC-0015,Privilege Abuse Risk,"
+Incident ID: INC-0015
+
+User: USR00015
+Department: Security
+Privilege Level: admin
+
+Assessment: Privilege Abuse Risk
+Severity: CRITICAL
+
+Summary:
+User generated 11 suspicious events.
+
+Highest observed risk score: 57
+
+Blast Radius: 20
+
+Critical Systems Accessible:
+3
+
+Investigation Recommended.
+",Immediate investigation and temporary access review,4,"['HRIS', 'SIEM', 'GL_System', 'Data_Lake', 'Email_Archive', 'File_Share', 'Customer_Vault']","['login', 'sql_query', 'api_call', 'admin_operation']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0015
+
+User ID: USR00015
+Department: Security
+Privilege Level: admin
+
+Assessment: Privilege Abuse Risk
+Severity: CRITICAL
+
+Metrics:
+- Highest Risk Score: 57
+- Blast Radius: 20
+- Critical Systems: 3
+- Suspicious Events: 11
+
+Observed Resources:
+['HRIS', 'SIEM', 'GL_System', 'Data_Lake', 'Email_Archive', 'File_Share', 'Customer_Vault']
+
+Observed Actions:
+['login', 'sql_query', 'api_call', 'admin_operation']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+","**Incident ID:** INC-0015
+**Analyst:** Senior SOC Analyst
+
+---
+
+### 1. Executive Summary
+
+A critical privilege abuse incident has been detected involving USR00015, an admin-level user from the Security department. The user is exhibiting highly suspicious behavior with a high-risk score of 57, a blast radius of 20, impacting 3 critical systems, and generating 11 suspicious events. Observed actions include `sql_query`, `api_call`, and `admin_operation` across sensitive resources such as HRIS, SIEM, GL_System, Data_Lake, Email_Archive, File_Share, and Customer_Vault. This incident poses an immediate and severe risk of data exfiltration, system compromise, and financial manipulation.
+
+### 2. Evidence and Indicators
+
+*   **User Context:** USR00015, an admin user within the Security department, is the source of the anomalous activity, raising concerns about insider threat or compromised credentials for a highly trusted account.
+*   **Severity & Risk:** Assessed as CRITICAL with a Highest Risk Score of 57, indicating extreme danger and urgency.
+*   **Scope of Impact:**
+    *   **Blast Radius:** 20 observed resources/entities suggest widespread access and potential compromise.
+    *   **Critical Systems Affected:** Direct impact on 3 critical systems, including the SIEM (security infrastructure), GL_System (financial records), and Customer_Vault (highly sensitive customer data).
+*   **Observed Resources:** Access to an extensive list of sensitive systems:
+    *   **HRIS:** Employee PII.
+    *   **SIEM:** Core security monitoring and configuration.
+    *   **GL_System:** Financial transactions and reporting.
+    *   **Data_Lake:** Broad data repository, potentially containing IP or sensitive data.
+    *   **Email_Archive:** Historical communications, potentially confidential.
+    *   **File_Share:** General storage, can contain various sensitive files.
+    *   **Customer_Vault:** Highly confidential customer data.
+*   **Observed Actions:**
+    *   `sql_query`: Direct database interaction, often indicative of data extraction, manipulation, or unauthorized access attempts beyond standard application interfaces.
+    *   `api_call`: Programmatic access, potentially for automation of data extraction or system configuration changes.
+    *   `admin_operation`: Execution of elevated administrative functions, capable of making significant, unauthorized system changes, data deletion, or privilege escalation.
+*   **Event Volume:** 11 distinct suspicious events signify a pattern of activity rather than an isolated anomaly.
+
+### 3. Potential Business Impact
+
+*   **Data Breach & Exfiltration:** High probability of exfiltration of sensitive employee PII (HRIS), customer data (Customer_Vault), financial records (GL_System), and intellectual property (Data_Lake, File_Share, Email_Archive).
+*   **Financial Loss & Fraud:** Manipulation of financial data within the GL_System leading to monetary loss, inaccurate reporting, or regulatory non-compliance.
+*   **Reputational Damage:** Significant erosion of customer and partner trust due to data breaches and potential insider threat, leading to long-term brand impact.
+*   **Operational Disruption & Security Compromise:** Unauthorized modifications to critical systems and security infrastructure (SIEM), potentially disabling security controls, creating backdoors, or causing operational outages.
+*   **Regulatory Fines & Legal Action:** Non-compliance with data protection regulations (e.g., GDPR, CCPA) and potential legal ramifications from affected parties.
+*   **Loss of Trust in Security Operations:** An insider threat originating from the Security department severely undermines organizational trust and security posture.
+
+### 4. Recommended Remediation Actions
+
+1.  **Immediate Containment (Within 1 Hour):**
+    *   Immediately disable and revoke all access for USR00015 across all systems and applications.
+    *   Terminate all active sessions for USR00015.
+    *   Isolate any potentially compromised endpoints or systems directly associated with USR00015's recent activity.
+    *   Temporarily revoke USR00015's departmental privileges, pending investigation outcomes.
+2.  **Investigation & Forensic Analysis (Within 24-48 Hours):**
+    *   Initiate a comprehensive forensic investigation to determine the full scope of compromise, including specific data accessed, modified, or exfiltrated.
+    *   Analyze logs from HRIS, SIEM, GL_System, Data_Lake, Email_Archive, File_Share, and Customer_Vault for exact `sql_query` commands, `api_call` parameters, and `admin_operation` details.
+    *   Review SIEM configurations for any unauthorized changes, alert suppressions, or audit log tampering.
+    *   Determine if USR00015's credentials were compromised (e.g., phishing, malware) or if it is an intentional insider threat.
+    *   Search for any persistence mechanisms established by the attacker.
+    *   Engage HR and Legal departments immediately, especially if insider threat is suspected.
+3.  **Long-Term Remediation & Prevention:**
+    *   Conduct a full security review of all privileged accounts and access management processes, particularly within the Security department.
+    *   Implement enhanced User and Entity Behavior Analytics (UEBA) rules specifically targeting anomalous activity from privileged accounts.
+    *   Strengthen segregation of duties policies and enforce least privilege principles, even for security personnel.
+    *   Review and improve database access controls and API security.
+    *   Conduct targeted security awareness training on insider threat detection and reporting.
+
+### 5. Priority Level
+
+**CRITICAL - P1 (Urgent)**
+
+This incident requires immediate executive attention and dedicated resources due to its CRITICAL severity, the privileged nature of the compromised account (Security admin), the widespread impact across critical and sensitive systems, and the high potential for data breach, financial loss, and severe reputational damage."
+USR00016,IT,user,11,37,27.363636363636363,0,1,LOW,INC-0016,Suspicious Activity,"
+Incident ID: INC-0016
+
+User: USR00016
+Department: IT
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Summary:
+User generated 11 suspicious events.
+
+Highest observed risk score: 37
+
+Blast Radius: 1
+
+Critical Systems Accessible:
+0
+
+Investigation Recommended.
+",No immediate action required,1,"['BI_Tool', 'Admin_Console', 'PROD_DB', 'Email_Archive', 'SIEM', 'HRIS', 'File_Share']","['admin_operation', 'login', 'sql_query', 'export_data', 'file_access', 'api_call']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0016
+
+User ID: USR00016
+Department: IT
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Metrics:
+- Highest Risk Score: 37
+- Blast Radius: 1
+- Critical Systems: 0
+- Suspicious Events: 11
+
+Observed Resources:
+['BI_Tool', 'Admin_Console', 'PROD_DB', 'Email_Archive', 'SIEM', 'HRIS', 'File_Share']
+
+Observed Actions:
+['admin_operation', 'login', 'sql_query', 'export_data', 'file_access', 'api_call']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00017,Executive,power-user,12,55,40.75,1,9,MEDIUM,INC-0017,Suspicious Activity,"
+Incident ID: INC-0017
+
+User: USR00017
+Department: Executive
+Privilege Level: power-user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Summary:
+User generated 12 suspicious events.
+
+Highest observed risk score: 55
+
+Blast Radius: 9
+
+Critical Systems Accessible:
+1
+
+Investigation Recommended.
+",Monitor and validate business justification,2,"['BI_Tool', 'File_Share', 'Admin_Console', 'PROD_DB', 'HRIS', 'Data_Lake', 'Email_Archive', 'Customer_Vault', 'SIEM']","['sql_query', 'login', 'export_data', 'api_call', 'file_access']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0017
+
+User ID: USR00017
+Department: Executive
+Privilege Level: power-user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Metrics:
+- Highest Risk Score: 55
+- Blast Radius: 9
+- Critical Systems: 1
+- Suspicious Events: 12
+
+Observed Resources:
+['BI_Tool', 'File_Share', 'Admin_Console', 'PROD_DB', 'HRIS', 'Data_Lake', 'Email_Archive', 'Customer_Vault', 'SIEM']
+
+Observed Actions:
+['sql_query', 'login', 'export_data', 'api_call', 'file_access']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00018,Operations,power-user,18,56,45.5,1,10,HIGH,INC-0018,Suspicious Activity,"
+Incident ID: INC-0018
+
+User: USR00018
+Department: Operations
+Privilege Level: power-user
+
+Assessment: Suspicious Activity
+Severity: HIGH
+
+Summary:
+User generated 18 suspicious events.
+
+Highest observed risk score: 56
+
+Blast Radius: 10
+
+Critical Systems Accessible:
+1
+
+Investigation Recommended.
+",Security team review within 24 hours,3,"['Admin_Console', 'BI_Tool', 'HRIS', 'GL_System', 'Customer_Vault', 'Data_Lake', 'PROD_DB', 'Email_Archive']","['login', 'export_data', 'api_call', 'sql_query', 'file_access', 'admin_operation']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0018
+
+User ID: USR00018
+Department: Operations
+Privilege Level: power-user
+
+Assessment: Suspicious Activity
+Severity: HIGH
+
+Metrics:
+- Highest Risk Score: 56
+- Blast Radius: 10
+- Critical Systems: 1
+- Suspicious Events: 18
+
+Observed Resources:
+['Admin_Console', 'BI_Tool', 'HRIS', 'GL_System', 'Customer_Vault', 'Data_Lake', 'PROD_DB', 'Email_Archive']
+
+Observed Actions:
+['login', 'export_data', 'api_call', 'sql_query', 'file_access', 'admin_operation']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00019,Finance,user,15,35,19.2,0,2,LOW,INC-0019,Suspicious Activity,"
+Incident ID: INC-0019
+
+User: USR00019
+Department: Finance
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Summary:
+User generated 15 suspicious events.
+
+Highest observed risk score: 35
+
+Blast Radius: 2
+
+Critical Systems Accessible:
+0
+
+Investigation Recommended.
+",No immediate action required,1,"['BI_Tool', 'Data_Lake', 'Customer_Vault', 'SIEM', 'Admin_Console', 'Email_Archive', 'HRIS', 'PROD_DB']","['login', 'admin_operation', 'sql_query', 'file_access', 'export_data']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0019
+
+User ID: USR00019
+Department: Finance
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Metrics:
+- Highest Risk Score: 35
+- Blast Radius: 2
+- Critical Systems: 0
+- Suspicious Events: 15
+
+Observed Resources:
+['BI_Tool', 'Data_Lake', 'Customer_Vault', 'SIEM', 'Admin_Console', 'Email_Archive', 'HRIS', 'PROD_DB']
+
+Observed Actions:
+['login', 'admin_operation', 'sql_query', 'file_access', 'export_data']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00020,IT,user,11,35,25.545454545454547,0,1,LOW,INC-0020,Suspicious Activity,"
+Incident ID: INC-0020
+
+User: USR00020
+Department: IT
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Summary:
+User generated 11 suspicious events.
+
+Highest observed risk score: 35
+
+Blast Radius: 1
+
+Critical Systems Accessible:
+0
+
+Investigation Recommended.
+",No immediate action required,1,"['Data_Lake', 'File_Share', 'Email_Archive', 'SIEM', 'PROD_DB', 'Customer_Vault', 'BI_Tool', 'GL_System', 'Admin_Console']","['api_call', 'admin_operation', 'sql_query', 'login', 'file_access', 'export_data']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0020
+
+User ID: USR00020
+Department: IT
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Metrics:
+- Highest Risk Score: 35
+- Blast Radius: 1
+- Critical Systems: 0
+- Suspicious Events: 11
+
+Observed Resources:
+['Data_Lake', 'File_Share', 'Email_Archive', 'SIEM', 'PROD_DB', 'Customer_Vault', 'BI_Tool', 'GL_System', 'Admin_Console']
+
+Observed Actions:
+['api_call', 'admin_operation', 'sql_query', 'login', 'file_access', 'export_data']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00021,Marketing,user,5,25,19.4,0,1,LOW,INC-0021,Suspicious Activity,"
+Incident ID: INC-0021
+
+User: USR00021
+Department: Marketing
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Summary:
+User generated 5 suspicious events.
+
+Highest observed risk score: 25
+
+Blast Radius: 1
+
+Critical Systems Accessible:
+0
+
+Investigation Recommended.
+",No immediate action required,1,"['SIEM', 'Customer_Vault', 'HRIS', 'Email_Archive']","['admin_operation', 'export_data', 'api_call']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0021
+
+User ID: USR00021
+Department: Marketing
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Metrics:
+- Highest Risk Score: 25
+- Blast Radius: 1
+- Critical Systems: 0
+- Suspicious Events: 5
+
+Observed Resources:
+['SIEM', 'Customer_Vault', 'HRIS', 'Email_Archive']
+
+Observed Actions:
+['admin_operation', 'export_data', 'api_call']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00022,Legal,user,13,51,34.0,1,6,MEDIUM,INC-0022,Suspicious Activity,"
+Incident ID: INC-0022
+
+User: USR00022
+Department: Legal
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Summary:
+User generated 13 suspicious events.
+
+Highest observed risk score: 51
+
+Blast Radius: 6
+
+Critical Systems Accessible:
+1
+
+Investigation Recommended.
+",Monitor and validate business justification,2,"['Admin_Console', 'SIEM', 'Data_Lake', 'Email_Archive', 'GL_System', 'Customer_Vault', 'HRIS']","['login', 'sql_query', 'export_data', 'admin_operation', 'file_access', 'api_call']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0022
+
+User ID: USR00022
+Department: Legal
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Metrics:
+- Highest Risk Score: 51
+- Blast Radius: 6
+- Critical Systems: 1
+- Suspicious Events: 13
+
+Observed Resources:
+['Admin_Console', 'SIEM', 'Data_Lake', 'Email_Archive', 'GL_System', 'Customer_Vault', 'HRIS']
+
+Observed Actions:
+['login', 'sql_query', 'export_data', 'admin_operation', 'file_access', 'api_call']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00023,Legal,power-user,16,56,42.25,2,13,HIGH,INC-0023,Critical Asset Exposure,"
+Incident ID: INC-0023
+
+User: USR00023
+Department: Legal
+Privilege Level: power-user
+
+Assessment: Critical Asset Exposure
+Severity: HIGH
+
+Summary:
+User generated 16 suspicious events.
+
+Highest observed risk score: 56
+
+Blast Radius: 13
+
+Critical Systems Accessible:
+2
+
+Investigation Recommended.
+",Security team review within 24 hours,3,"['PROD_DB', 'HRIS', 'SIEM', 'Email_Archive', 'Admin_Console', 'GL_System']","['admin_operation', 'login', 'api_call', 'sql_query', 'export_data']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0023
+
+User ID: USR00023
+Department: Legal
+Privilege Level: power-user
+
+Assessment: Critical Asset Exposure
+Severity: HIGH
+
+Metrics:
+- Highest Risk Score: 56
+- Blast Radius: 13
+- Critical Systems: 2
+- Suspicious Events: 16
+
+Observed Resources:
+['PROD_DB', 'HRIS', 'SIEM', 'Email_Archive', 'Admin_Console', 'GL_System']
+
+Observed Actions:
+['admin_operation', 'login', 'api_call', 'sql_query', 'export_data']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00024,Compliance,user,13,40,29.076923076923077,1,5,MEDIUM,INC-0024,Suspicious Activity,"
+Incident ID: INC-0024
+
+User: USR00024
+Department: Compliance
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Summary:
+User generated 13 suspicious events.
+
+Highest observed risk score: 40
+
+Blast Radius: 5
+
+Critical Systems Accessible:
+1
+
+Investigation Recommended.
+",Monitor and validate business justification,2,"['Data_Lake', 'HRIS', 'GL_System', 'Customer_Vault', 'File_Share', 'PROD_DB', 'Admin_Console', 'Email_Archive']","['sql_query', 'export_data', 'file_access', 'admin_operation', 'login', 'api_call']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0024
+
+User ID: USR00024
+Department: Compliance
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Metrics:
+- Highest Risk Score: 40
+- Blast Radius: 5
+- Critical Systems: 1
+- Suspicious Events: 13
+
+Observed Resources:
+['Data_Lake', 'HRIS', 'GL_System', 'Customer_Vault', 'File_Share', 'PROD_DB', 'Admin_Console', 'Email_Archive']
+
+Observed Actions:
+['sql_query', 'export_data', 'file_access', 'admin_operation', 'login', 'api_call']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00025,Marketing,power-user,8,27,18.875,1,8,LOW,INC-0025,Suspicious Activity,"
+Incident ID: INC-0025
+
+User: USR00025
+Department: Marketing
+Privilege Level: power-user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Summary:
+User generated 8 suspicious events.
+
+Highest observed risk score: 27
+
+Blast Radius: 8
+
+Critical Systems Accessible:
+1
+
+Investigation Recommended.
+",No immediate action required,1,"['Admin_Console', 'File_Share', 'Email_Archive', 'SIEM', 'BI_Tool']","['file_access', 'api_call', 'export_data']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0025
+
+User ID: USR00025
+Department: Marketing
+Privilege Level: power-user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Metrics:
+- Highest Risk Score: 27
+- Blast Radius: 8
+- Critical Systems: 1
+- Suspicious Events: 8
+
+Observed Resources:
+['Admin_Console', 'File_Share', 'Email_Archive', 'SIEM', 'BI_Tool']
+
+Observed Actions:
+['file_access', 'api_call', 'export_data']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00026,Finance,user,14,51,31.928571428571427,2,10,HIGH,INC-0026,Critical Asset Exposure,"
+Incident ID: INC-0026
+
+User: USR00026
+Department: Finance
+Privilege Level: user
+
+Assessment: Critical Asset Exposure
+Severity: HIGH
+
+Summary:
+User generated 14 suspicious events.
+
+Highest observed risk score: 51
+
+Blast Radius: 10
+
+Critical Systems Accessible:
+2
+
+Investigation Recommended.
+",Security team review within 24 hours,3,"['GL_System', 'Admin_Console', 'Customer_Vault', 'BI_Tool', 'Data_Lake', 'Email_Archive', 'HRIS']","['export_data', 'api_call', 'login', 'file_access', 'sql_query', 'admin_operation']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0026
+
+User ID: USR00026
+Department: Finance
+Privilege Level: user
+
+Assessment: Critical Asset Exposure
+Severity: HIGH
+
+Metrics:
+- Highest Risk Score: 51
+- Blast Radius: 10
+- Critical Systems: 2
+- Suspicious Events: 14
+
+Observed Resources:
+['GL_System', 'Admin_Console', 'Customer_Vault', 'BI_Tool', 'Data_Lake', 'Email_Archive', 'HRIS']
+
+Observed Actions:
+['export_data', 'api_call', 'login', 'file_access', 'sql_query', 'admin_operation']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00027,Support,admin,8,52,44.625,3,20,HIGH,INC-0027,Privilege Abuse Risk,"
+Incident ID: INC-0027
+
+User: USR00027
+Department: Support
+Privilege Level: admin
+
+Assessment: Privilege Abuse Risk
+Severity: HIGH
+
+Summary:
+User generated 8 suspicious events.
+
+Highest observed risk score: 52
+
+Blast Radius: 20
+
+Critical Systems Accessible:
+3
+
+Investigation Recommended.
+",Security team review within 24 hours,3,"['HRIS', 'File_Share', 'Email_Archive', 'BI_Tool', 'SIEM', 'Customer_Vault']","['login', 'api_call', 'admin_operation', 'file_access']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0027
+
+User ID: USR00027
+Department: Support
+Privilege Level: admin
+
+Assessment: Privilege Abuse Risk
+Severity: HIGH
+
+Metrics:
+- Highest Risk Score: 52
+- Blast Radius: 20
+- Critical Systems: 3
+- Suspicious Events: 8
+
+Observed Resources:
+['HRIS', 'File_Share', 'Email_Archive', 'BI_Tool', 'SIEM', 'Customer_Vault']
+
+Observed Actions:
+['login', 'api_call', 'admin_operation', 'file_access']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00028,HR,admin,14,47,33.07142857142857,1,14,MEDIUM,INC-0028,Suspicious Activity,"
+Incident ID: INC-0028
+
+User: USR00028
+Department: HR
+Privilege Level: admin
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Summary:
+User generated 14 suspicious events.
+
+Highest observed risk score: 47
+
+Blast Radius: 14
+
+Critical Systems Accessible:
+1
+
+Investigation Recommended.
+",Monitor and validate business justification,2,"['Customer_Vault', 'Admin_Console', 'BI_Tool', 'Data_Lake', 'HRIS', 'File_Share', 'Email_Archive']","['api_call', 'sql_query', 'login', 'file_access', 'admin_operation', 'export_data']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0028
+
+User ID: USR00028
+Department: HR
+Privilege Level: admin
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Metrics:
+- Highest Risk Score: 47
+- Blast Radius: 14
+- Critical Systems: 1
+- Suspicious Events: 14
+
+Observed Resources:
+['Customer_Vault', 'Admin_Console', 'BI_Tool', 'Data_Lake', 'HRIS', 'File_Share', 'Email_Archive']
+
+Observed Actions:
+['api_call', 'sql_query', 'login', 'file_access', 'admin_operation', 'export_data']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00029,Support,user,6,38,25.333333333333332,1,5,LOW,INC-0029,Suspicious Activity,"
+Incident ID: INC-0029
+
+User: USR00029
+Department: Support
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Summary:
+User generated 6 suspicious events.
+
+Highest observed risk score: 38
+
+Blast Radius: 5
+
+Critical Systems Accessible:
+1
+
+Investigation Recommended.
+",No immediate action required,1,"['SIEM', 'File_Share', 'HRIS', 'Admin_Console', 'BI_Tool']","['api_call', 'admin_operation', 'export_data', 'file_access', 'sql_query']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0029
+
+User ID: USR00029
+Department: Support
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Metrics:
+- Highest Risk Score: 38
+- Blast Radius: 5
+- Critical Systems: 1
+- Suspicious Events: 6
+
+Observed Resources:
+['SIEM', 'File_Share', 'HRIS', 'Admin_Console', 'BI_Tool']
+
+Observed Actions:
+['api_call', 'admin_operation', 'export_data', 'file_access', 'sql_query']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00030,Marketing,service-account,13,40,26.46153846153846,1,6,MEDIUM,INC-0030,Suspicious Activity,"
+Incident ID: INC-0030
+
+User: USR00030
+Department: Marketing
+Privilege Level: service-account
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Summary:
+User generated 13 suspicious events.
+
+Highest observed risk score: 40
+
+Blast Radius: 6
+
+Critical Systems Accessible:
+1
+
+Investigation Recommended.
+",Monitor and validate business justification,2,"['GL_System', 'SIEM', 'HRIS', 'Data_Lake', 'Customer_Vault', 'Email_Archive', 'PROD_DB']","['admin_operation', 'login', 'file_access', 'sql_query', 'api_call', 'export_data']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0030
+
+User ID: USR00030
+Department: Marketing
+Privilege Level: service-account
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Metrics:
+- Highest Risk Score: 40
+- Blast Radius: 6
+- Critical Systems: 1
+- Suspicious Events: 13
+
+Observed Resources:
+['GL_System', 'SIEM', 'HRIS', 'Data_Lake', 'Customer_Vault', 'Email_Archive', 'PROD_DB']
+
+Observed Actions:
+['admin_operation', 'login', 'file_access', 'sql_query', 'api_call', 'export_data']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00031,Finance,power-user,12,43,30.083333333333332,0,5,LOW,INC-0031,Suspicious Activity,"
+Incident ID: INC-0031
+
+User: USR00031
+Department: Finance
+Privilege Level: power-user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Summary:
+User generated 12 suspicious events.
+
+Highest observed risk score: 43
+
+Blast Radius: 5
+
+Critical Systems Accessible:
+0
+
+Investigation Recommended.
+",No immediate action required,1,"['GL_System', 'BI_Tool', 'HRIS', 'Customer_Vault', 'PROD_DB', 'File_Share']","['export_data', 'admin_operation', 'login', 'api_call', 'file_access', 'sql_query']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0031
+
+User ID: USR00031
+Department: Finance
+Privilege Level: power-user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Metrics:
+- Highest Risk Score: 43
+- Blast Radius: 5
+- Critical Systems: 0
+- Suspicious Events: 12
+
+Observed Resources:
+['GL_System', 'BI_Tool', 'HRIS', 'Customer_Vault', 'PROD_DB', 'File_Share']
+
+Observed Actions:
+['export_data', 'admin_operation', 'login', 'api_call', 'file_access', 'sql_query']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00032,Support,user,13,50,28.384615384615383,2,10,HIGH,INC-0032,Critical Asset Exposure,"
+Incident ID: INC-0032
+
+User: USR00032
+Department: Support
+Privilege Level: user
+
+Assessment: Critical Asset Exposure
+Severity: HIGH
+
+Summary:
+User generated 13 suspicious events.
+
+Highest observed risk score: 50
+
+Blast Radius: 10
+
+Critical Systems Accessible:
+2
+
+Investigation Recommended.
+",Security team review within 24 hours,3,"['Admin_Console', 'HRIS', 'BI_Tool', 'SIEM', 'Data_Lake', 'Customer_Vault', 'PROD_DB', 'GL_System']","['admin_operation', 'export_data', 'api_call', 'file_access']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0032
+
+User ID: USR00032
+Department: Support
+Privilege Level: user
+
+Assessment: Critical Asset Exposure
+Severity: HIGH
+
+Metrics:
+- Highest Risk Score: 50
+- Blast Radius: 10
+- Critical Systems: 2
+- Suspicious Events: 13
+
+Observed Resources:
+['Admin_Console', 'HRIS', 'BI_Tool', 'SIEM', 'Data_Lake', 'Customer_Vault', 'PROD_DB', 'GL_System']
+
+Observed Actions:
+['admin_operation', 'export_data', 'api_call', 'file_access']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00033,Legal,power-user,9,38,26.22222222222222,1,10,MEDIUM,INC-0033,Suspicious Activity,"
+Incident ID: INC-0033
+
+User: USR00033
+Department: Legal
+Privilege Level: power-user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Summary:
+User generated 9 suspicious events.
+
+Highest observed risk score: 38
+
+Blast Radius: 10
+
+Critical Systems Accessible:
+1
+
+Investigation Recommended.
+",Monitor and validate business justification,2,"['Customer_Vault', 'SIEM', 'BI_Tool', 'PROD_DB', 'Data_Lake']","['sql_query', 'admin_operation', 'file_access', 'login', 'api_call']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0033
+
+User ID: USR00033
+Department: Legal
+Privilege Level: power-user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Metrics:
+- Highest Risk Score: 38
+- Blast Radius: 10
+- Critical Systems: 1
+- Suspicious Events: 9
+
+Observed Resources:
+['Customer_Vault', 'SIEM', 'BI_Tool', 'PROD_DB', 'Data_Lake']
+
+Observed Actions:
+['sql_query', 'admin_operation', 'file_access', 'login', 'api_call']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00034,Operations,service-account,17,54,28.058823529411764,1,6,MEDIUM,INC-0034,Suspicious Activity,"
+Incident ID: INC-0034
+
+User: USR00034
+Department: Operations
+Privilege Level: service-account
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Summary:
+User generated 17 suspicious events.
+
+Highest observed risk score: 54
+
+Blast Radius: 6
+
+Critical Systems Accessible:
+1
+
+Investigation Recommended.
+",Monitor and validate business justification,2,"['HRIS', 'SIEM', 'Email_Archive', 'Data_Lake', 'GL_System', 'Admin_Console', 'BI_Tool', 'Customer_Vault', 'File_Share']","['admin_operation', 'sql_query', 'api_call', 'file_access', 'login']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0034
+
+User ID: USR00034
+Department: Operations
+Privilege Level: service-account
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Metrics:
+- Highest Risk Score: 54
+- Blast Radius: 6
+- Critical Systems: 1
+- Suspicious Events: 17
+
+Observed Resources:
+['HRIS', 'SIEM', 'Email_Archive', 'Data_Lake', 'GL_System', 'Admin_Console', 'BI_Tool', 'Customer_Vault', 'File_Share']
+
+Observed Actions:
+['admin_operation', 'sql_query', 'api_call', 'file_access', 'login']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00035,Executive,admin,14,72,61.285714285714285,3,20,CRITICAL,INC-0035,Potential Data Exfiltration,"
+Incident ID: INC-0035
+
+User: USR00035
+Department: Executive
+Privilege Level: admin
+
+Assessment: Potential Data Exfiltration
+Severity: CRITICAL
+
+Summary:
+User generated 14 suspicious events.
+
+Highest observed risk score: 72
+
+Blast Radius: 20
+
+Critical Systems Accessible:
+3
+
+Investigation Recommended.
+",Immediate investigation and temporary access review,4,"['Admin_Console', 'GL_System', 'Customer_Vault', 'PROD_DB', 'Data_Lake', 'SIEM', 'BI_Tool']","['login', 'sql_query', 'export_data', 'admin_operation']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0035
+
+User ID: USR00035
+Department: Executive
+Privilege Level: admin
+
+Assessment: Potential Data Exfiltration
+Severity: CRITICAL
+
+Metrics:
+- Highest Risk Score: 72
+- Blast Radius: 20
+- Critical Systems: 3
+- Suspicious Events: 14
+
+Observed Resources:
+['Admin_Console', 'GL_System', 'Customer_Vault', 'PROD_DB', 'Data_Lake', 'SIEM', 'BI_Tool']
+
+Observed Actions:
+['login', 'sql_query', 'export_data', 'admin_operation']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+","**Incident Analysis: INC-0035**
+
+---
+
+### 1. Executive Summary
+
+A Critical security incident involving potential data exfiltration by user USR00035, an Executive Department admin, has been identified. The user accessed and performed suspicious actions, including `sql_query`, `export_data`, and `admin_operation`, across multiple highly sensitive systems such as `GL_System`, `Customer_Vault`, and `PROD_DB`. The incident exhibits a high-risk score, significant blast radius, and impact on critical infrastructure, indicating an immediate and severe threat to organizational data confidentiality and integrity.
+
+### 2. Evidence and Indicators
+
+*   **User Profile:** USR00035, Executive Department, admin privilege level.
+*   **Observed Actions:** `login`, `sql_query`, `export_data`, `admin_operation`.
+*   **Impacted Resources:**
+    *   **Critical Systems:** `GL_System` (General Ledger), `Customer_Vault` (Sensitive Customer Data), `PROD_DB` (Production Database).
+    *   **Accessed Systems:** `Admin_Console`, `Data_Lake`, `SIEM` (Security Information and Event Management), `BI_Tool` (Business Intelligence).
+*   **Metrics:**
+    *   Highest Risk Score: 72 (High)
+    *   Blast Radius: 20 (Indicating widespread potential impact)
+    *   Critical Systems Impacted: 3
+    *   Suspicious Events: 14 (Indicating sustained or complex activity)
+*   **Assessment:** Potential Data Exfiltration.
+
+### 3. Potential Business Impact
+
+*   **Financial:** Significant regulatory fines (e.g., GDPR, CCPA, SOX), legal costs from data breach litigation, stock price devaluation, and disruption to financial operations due to `GL_System` compromise.
+*   **Reputational:** Severe brand damage, loss of customer trust, negative media coverage, and competitive disadvantage.
+*   **Operational:** Disruption of core business services, integrity compromise of critical production data, and potential loss of intellectual property.
+*   **Regulatory Compliance:** Non-compliance with data protection laws and financial regulations, leading to enforcement actions.
+*   **Security Posture:** Potential compromise of `SIEM` indicates a risk to security monitoring capabilities, allowing for sustained undetected activity or further exploitation.
+
+### 4. Recommended Remediation Actions
+
+**A. Containment:**
+1.  **Immediate Account Suspension:** Disable USR00035's user account and all associated service accounts.
+2.  **Network Isolation:** Temporarily isolate or restrict network egress from `GL_System`, `Customer_Vault`, `PROD_DB`, and `Data_Lake` to prevent further data exfiltration.
+3.  **Credential Reset:** Force password resets for all administrative and service accounts on impacted systems.
+
+**B. Eradication:**
+1.  **Forensic Analysis:** Conduct comprehensive forensic analysis on USR00035's workstation and all accessed servers (`Admin_Console`, `GL_System`, `Customer_Vault`, `PROD_DB`, `Data_Lake`, `SIEM`, `BI_Tool`) to determine the full scope of compromise, data accessed, and exfiltration methods.
+2.  **Scope Determination:** Identify precisely what data was exfiltrated, how much, and to where.
+3.  **Threat Hunting:** Scan for persistence mechanisms, backdoors, or lateral movement across the environment.
+4.  **Vulnerability Patching:** Address any identified vulnerabilities exploited during the incident.
+
+**C. Recovery:**
+1.  **System Restoration:** Restore affected systems from known-good backups if data integrity is compromised.
+2.  **Access Control Review:** Review and enhance access controls and segregation of duties for privileged accounts, especially within the Executive Department.
+3.  **DLP Enhancement:** Strengthen Data Loss Prevention (DLP) policies and monitoring capabilities.
+4.  **SIEM Audit:** Audit SIEM logs and configurations for potential manipulation or evasion attempts by the threat actor.
+
+**D. Post-Incident:**
+1.  **Internal Investigation:** Collaborate with HR and Legal departments to investigate the user's motive and actions.
+2.  **Legal Notification:** Engage legal counsel regarding potential regulatory disclosure requirements.
+3.  **Lessons Learned:** Conduct a post-incident review to identify gaps in security controls, policies, and incident response procedures.
+
+### 5. Priority Level
+
+**CRITICAL**
+
+**Justification:** The incident involves an admin-privileged user from the Executive Department performing suspicious actions, including data export, across multiple highly critical systems (`GL_System`, `Customer_Vault`, `PROD_DB`). The high-risk score, significant blast radius, and potential compromise of the `SIEM` indicate an immediate and severe threat to the organization's financial stability, regulatory compliance, reputation, and data confidentiality. Immediate action is required to contain and eradicate the threat."
+USR00036,Marketing,user,10,39,26.3,1,6,MEDIUM,INC-0036,Suspicious Activity,"
+Incident ID: INC-0036
+
+User: USR00036
+Department: Marketing
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Summary:
+User generated 10 suspicious events.
+
+Highest observed risk score: 39
+
+Blast Radius: 6
+
+Critical Systems Accessible:
+1
+
+Investigation Recommended.
+",Monitor and validate business justification,2,"['Admin_Console', 'Email_Archive', 'HRIS', 'PROD_DB', 'SIEM']","['admin_operation', 'export_data', 'sql_query', 'login', 'api_call', 'file_access']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0036
+
+User ID: USR00036
+Department: Marketing
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Metrics:
+- Highest Risk Score: 39
+- Blast Radius: 6
+- Critical Systems: 1
+- Suspicious Events: 10
+
+Observed Resources:
+['Admin_Console', 'Email_Archive', 'HRIS', 'PROD_DB', 'SIEM']
+
+Observed Actions:
+['admin_operation', 'export_data', 'sql_query', 'login', 'api_call', 'file_access']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00037,Finance,power-user,13,47,35.61538461538461,2,14,HIGH,INC-0037,Critical Asset Exposure,"
+Incident ID: INC-0037
+
+User: USR00037
+Department: Finance
+Privilege Level: power-user
+
+Assessment: Critical Asset Exposure
+Severity: HIGH
+
+Summary:
+User generated 13 suspicious events.
+
+Highest observed risk score: 47
+
+Blast Radius: 14
+
+Critical Systems Accessible:
+2
+
+Investigation Recommended.
+",Security team review within 24 hours,3,"['HRIS', 'Data_Lake', 'Email_Archive', 'Admin_Console', 'File_Share', 'SIEM', 'PROD_DB']","['admin_operation', 'file_access', 'export_data', 'api_call', 'sql_query', 'login']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0037
+
+User ID: USR00037
+Department: Finance
+Privilege Level: power-user
+
+Assessment: Critical Asset Exposure
+Severity: HIGH
+
+Metrics:
+- Highest Risk Score: 47
+- Blast Radius: 14
+- Critical Systems: 2
+- Suspicious Events: 13
+
+Observed Resources:
+['HRIS', 'Data_Lake', 'Email_Archive', 'Admin_Console', 'File_Share', 'SIEM', 'PROD_DB']
+
+Observed Actions:
+['admin_operation', 'file_access', 'export_data', 'api_call', 'sql_query', 'login']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00038,Compliance,user,9,24,15.333333333333334,0,1,LOW,INC-0038,Suspicious Activity,"
+Incident ID: INC-0038
+
+User: USR00038
+Department: Compliance
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Summary:
+User generated 9 suspicious events.
+
+Highest observed risk score: 24
+
+Blast Radius: 1
+
+Critical Systems Accessible:
+0
+
+Investigation Recommended.
+",No immediate action required,1,"['GL_System', 'SIEM', 'BI_Tool', 'HRIS', 'Data_Lake', 'Customer_Vault', 'Admin_Console']","['file_access', 'sql_query', 'export_data', 'api_call', 'admin_operation']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0038
+
+User ID: USR00038
+Department: Compliance
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Metrics:
+- Highest Risk Score: 24
+- Blast Radius: 1
+- Critical Systems: 0
+- Suspicious Events: 9
+
+Observed Resources:
+['GL_System', 'SIEM', 'BI_Tool', 'HRIS', 'Data_Lake', 'Customer_Vault', 'Admin_Console']
+
+Observed Actions:
+['file_access', 'sql_query', 'export_data', 'api_call', 'admin_operation']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00039,Engineering,user,17,30,17.235294117647058,0,2,LOW,INC-0039,Suspicious Activity,"
+Incident ID: INC-0039
+
+User: USR00039
+Department: Engineering
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Summary:
+User generated 17 suspicious events.
+
+Highest observed risk score: 30
+
+Blast Radius: 2
+
+Critical Systems Accessible:
+0
+
+Investigation Recommended.
+",No immediate action required,1,"['Customer_Vault', 'HRIS', 'Email_Archive', 'SIEM', 'File_Share', 'BI_Tool', 'Admin_Console', 'PROD_DB']","['export_data', 'login', 'sql_query', 'api_call', 'admin_operation', 'file_access']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0039
+
+User ID: USR00039
+Department: Engineering
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Metrics:
+- Highest Risk Score: 30
+- Blast Radius: 2
+- Critical Systems: 0
+- Suspicious Events: 17
+
+Observed Resources:
+['Customer_Vault', 'HRIS', 'Email_Archive', 'SIEM', 'File_Share', 'BI_Tool', 'Admin_Console', 'PROD_DB']
+
+Observed Actions:
+['export_data', 'login', 'sql_query', 'api_call', 'admin_operation', 'file_access']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00040,Security,power-user,18,50,35.888888888888886,0,4,MEDIUM,INC-0040,Suspicious Activity,"
+Incident ID: INC-0040
+
+User: USR00040
+Department: Security
+Privilege Level: power-user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Summary:
+User generated 18 suspicious events.
+
+Highest observed risk score: 50
+
+Blast Radius: 4
+
+Critical Systems Accessible:
+0
+
+Investigation Recommended.
+",Monitor and validate business justification,2,"['HRIS', 'Email_Archive', 'GL_System', 'Customer_Vault', 'SIEM', 'Admin_Console', 'Data_Lake', 'PROD_DB']","['sql_query', 'api_call', 'file_access', 'login', 'admin_operation']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0040
+
+User ID: USR00040
+Department: Security
+Privilege Level: power-user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Metrics:
+- Highest Risk Score: 50
+- Blast Radius: 4
+- Critical Systems: 0
+- Suspicious Events: 18
+
+Observed Resources:
+['HRIS', 'Email_Archive', 'GL_System', 'Customer_Vault', 'SIEM', 'Admin_Console', 'Data_Lake', 'PROD_DB']
+
+Observed Actions:
+['sql_query', 'api_call', 'file_access', 'login', 'admin_operation']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00041,Operations,power-user,12,40,24.416666666666668,0,4,LOW,INC-0041,Suspicious Activity,"
+Incident ID: INC-0041
+
+User: USR00041
+Department: Operations
+Privilege Level: power-user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Summary:
+User generated 12 suspicious events.
+
+Highest observed risk score: 40
+
+Blast Radius: 4
+
+Critical Systems Accessible:
+0
+
+Investigation Recommended.
+",No immediate action required,1,"['Data_Lake', 'Email_Archive', 'SIEM', 'HRIS', 'GL_System', 'Admin_Console', 'PROD_DB', 'File_Share']","['export_data', 'file_access', 'login', 'sql_query', 'api_call']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0041
+
+User ID: USR00041
+Department: Operations
+Privilege Level: power-user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Metrics:
+- Highest Risk Score: 40
+- Blast Radius: 4
+- Critical Systems: 0
+- Suspicious Events: 12
+
+Observed Resources:
+['Data_Lake', 'Email_Archive', 'SIEM', 'HRIS', 'GL_System', 'Admin_Console', 'PROD_DB', 'File_Share']
+
+Observed Actions:
+['export_data', 'file_access', 'login', 'sql_query', 'api_call']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00042,Support,user,10,39,26.8,0,1,LOW,INC-0042,Suspicious Activity,"
+Incident ID: INC-0042
+
+User: USR00042
+Department: Support
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Summary:
+User generated 10 suspicious events.
+
+Highest observed risk score: 39
+
+Blast Radius: 1
+
+Critical Systems Accessible:
+0
+
+Investigation Recommended.
+",No immediate action required,1,"['BI_Tool', 'Customer_Vault', 'Admin_Console', 'SIEM', 'Data_Lake', 'File_Share', 'HRIS', 'PROD_DB']","['admin_operation', 'api_call', 'file_access', 'export_data', 'sql_query', 'login']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0042
+
+User ID: USR00042
+Department: Support
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Metrics:
+- Highest Risk Score: 39
+- Blast Radius: 1
+- Critical Systems: 0
+- Suspicious Events: 10
+
+Observed Resources:
+['BI_Tool', 'Customer_Vault', 'Admin_Console', 'SIEM', 'Data_Lake', 'File_Share', 'HRIS', 'PROD_DB']
+
+Observed Actions:
+['admin_operation', 'api_call', 'file_access', 'export_data', 'sql_query', 'login']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00043,Operations,power-user,5,32,29.6,2,14,MEDIUM,INC-0043,Critical Asset Exposure,"
+Incident ID: INC-0043
+
+User: USR00043
+Department: Operations
+Privilege Level: power-user
+
+Assessment: Critical Asset Exposure
+Severity: MEDIUM
+
+Summary:
+User generated 5 suspicious events.
+
+Highest observed risk score: 32
+
+Blast Radius: 14
+
+Critical Systems Accessible:
+2
+
+Investigation Recommended.
+",Monitor and validate business justification,2,"['Customer_Vault', 'File_Share', 'HRIS', 'Email_Archive']","['sql_query', 'login', 'api_call']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0043
+
+User ID: USR00043
+Department: Operations
+Privilege Level: power-user
+
+Assessment: Critical Asset Exposure
+Severity: MEDIUM
+
+Metrics:
+- Highest Risk Score: 32
+- Blast Radius: 14
+- Critical Systems: 2
+- Suspicious Events: 5
+
+Observed Resources:
+['Customer_Vault', 'File_Share', 'HRIS', 'Email_Archive']
+
+Observed Actions:
+['sql_query', 'login', 'api_call']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00044,Finance,admin,14,71,54.92857142857143,2,18,CRITICAL,INC-0044,Potential Data Exfiltration,"
+Incident ID: INC-0044
+
+User: USR00044
+Department: Finance
+Privilege Level: admin
+
+Assessment: Potential Data Exfiltration
+Severity: CRITICAL
+
+Summary:
+User generated 14 suspicious events.
+
+Highest observed risk score: 71
+
+Blast Radius: 18
+
+Critical Systems Accessible:
+2
+
+Investigation Recommended.
+",Immediate investigation and temporary access review,4,"['HRIS', 'Customer_Vault', 'Admin_Console', 'PROD_DB', 'BI_Tool', 'SIEM', 'GL_System']","['sql_query', 'api_call', 'export_data', 'file_access', 'login', 'admin_operation']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0044
+
+User ID: USR00044
+Department: Finance
+Privilege Level: admin
+
+Assessment: Potential Data Exfiltration
+Severity: CRITICAL
+
+Metrics:
+- Highest Risk Score: 71
+- Blast Radius: 18
+- Critical Systems: 2
+- Suspicious Events: 14
+
+Observed Resources:
+['HRIS', 'Customer_Vault', 'Admin_Console', 'PROD_DB', 'BI_Tool', 'SIEM', 'GL_System']
+
+Observed Actions:
+['sql_query', 'api_call', 'export_data', 'file_access', 'login', 'admin_operation']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+","**Incident Analysis: INC-0044**
+
+**1. Executive Summary**
+Incident INC-0044 involves a high-privilege user (USR00044, Finance Department, admin) with a confirmed potential data exfiltration attempt. The incident is assessed as CRITICAL with a high-risk score of 71, impacting 2 critical systems and a blast radius of 18, stemming from 14 suspicious events. Observed actions include explicit `export_data` commands, `sql_query`, and `api_call` across highly sensitive resources such as HRIS, Customer_Vault, PROD_DB, GL_System, and unusually, the SIEM. This indicates a targeted operation with severe potential for data breach, regulatory non-compliance, and significant reputational and financial damage. Immediate containment and investigation are paramount.
+
+**2. Evidence and Indicators**
+*   **User Profile:** USR00044 (Finance Department) possesses `admin` privileges, which is highly unusual for the role and contributes to elevated risk.
+*   **Observed Actions:**
+    *   `export_data`: Direct indication of an attempt to extract data.
+    *   `sql_query`: Used for data reconnaissance and extraction from databases.
+    *   `api_call`: Programmatic access potentially used for data transfer or system interaction.
+    *   `admin_operation`: Leveraging elevated privileges for unauthorized activities or system manipulation.
+    *   `file_access`: Potentially accessing sensitive files or staging exported data.
+    *   `login`: Initial access point before suspicious activities commenced.
+*   **Affected Resources:**
+    *   `HRIS`, `Customer_Vault`, `PROD_DB`, `GL_System`: All contain highly sensitive PII, financial, or proprietary business data.
+    *   `SIEM`: Access by a Finance user is highly suspicious and could indicate an attempt to evade detection, understand security posture, or disrupt monitoring.
+    *   `Admin_Console`: Indicates the use of elevated privileges to manage or access critical systems.
+*   **Metrics:** Highest Risk Score (71), significant Blast Radius (18), 2 Critical Systems impacted, and 14 distinct Suspicious Events confirm a pattern of malicious activity.
+
+**3. Potential Business Impact**
+*   **Data Breach:** High likelihood of exfiltration of sensitive employee PII (HRIS), customer PII/financial data (Customer_Vault), proprietary business information (PROD_DB), and critical financial records (GL_System).
+*   **Regulatory Fines & Legal Action:** Violations of data protection regulations (e.g., GDPR, CCPA, SOX) resulting in significant fines and potential lawsuits.
+*   **Reputational Damage:** Severe loss of customer, employee, and stakeholder trust; negative public perception.
+*   **Financial Loss:** Direct costs for incident response, forensic investigations, legal counsel, credit monitoring for affected individuals, and potential stock price decline.
+*   **Operational Disruption:** Potential system misconfigurations from `admin_operation`, data integrity issues, or impact on critical business processes due to data loss.
+*   **Competitive Disadvantage:** If proprietary or strategic business data is exfiltrated.
+
+**4. Recommended Remediation Actions**
+
+**Containment (Immediate - within minutes):**
+1.  **Disable Account:** Immediately disable USR00044's user account across all systems.
+2.  **Revoke Privileges:** Revoke all admin and high-level privileges associated with USR00044's user profile.
+3.  **Network Isolation:** Isolate USR00044's primary workstation/endpoint from the network.
+4.  **Block Outbound:** Implement temporary firewall rules to block suspicious outbound connections from any identified source IPs associated with USR00044.
+
+**Eradication & Investigation (High Priority - within hours):**
+1.  **Scope Assessment:** Determine the full scope of exfiltrated data, including data types and volume.
+2.  **Exfiltration Destination:** Identify the destination of any exfiltrated data (IP addresses, cloud storage, external systems).
+3.  **Forensic Image:** Obtain forensic images of USR00044's primary endpoint and any other accessed systems (servers, databases).
+4.  **Log Review:** Conduct a thorough review of logs from HRIS, Customer_Vault, PROD_DB, BI_Tool, GL_System, and particularly the SIEM, for further unauthorized access, privilege escalation, or attempts to cover tracks.
+5.  **Malware Scan:** Scan USR00044's workstation and potentially affected servers for malware, rootkits, or backdoors.
+6.  **Admin Account Review:** Audit all admin accounts and privileges within the Finance department and critical systems to identify any other misconfigurations or compromised accounts.
+
+**Recovery (Medium Priority - ongoing):**
+1.  **Restore Data:** If data integrity was compromised, coordinate with system owners for data restoration from clean backups.
+2.  **Password Resets:** Initiate mandatory password resets for all users within the Finance department, and any users with access to the critical systems identified.
+3.  **Affected Party Notification:** Prepare for potential legal and public relations responses, including notifying affected customers/employees if data exfiltration is confirmed.
+
+**Post-Incident Analysis & Hardening (Ongoing):**
+1.  **Forensic Report:** Generate a detailed forensic report on the incident, including timelines, methods, and impact.
+2.  **Access Control Review:** Conduct a comprehensive audit of all access control lists (ACLs) and Role-Based Access Control (RBAC) policies, focusing on privileged access for non-IT personnel.
+3.  **DLP Enhancement:** Review and enhance Data Loss Prevention (DLP) policies and controls, specifically targeting the types of data and systems involved.
+4.  **User Behavior Analytics (UBA):** Implement or enhance UBA solutions to detect anomalous user activities, especially for privileged accounts.
+5.  **Security Awareness Training:** Conduct mandatory, targeted security awareness training for all employees, emphasizing insider threat, data handling, and acceptable use of company resources.
+
+**5. Priority Level**
+**P0 - CRITICAL (Immediate Action Required)**"
+USR00045,Security,user,9,27,16.555555555555557,0,2,LOW,INC-0045,Suspicious Activity,"
+Incident ID: INC-0045
+
+User: USR00045
+Department: Security
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Summary:
+User generated 9 suspicious events.
+
+Highest observed risk score: 27
+
+Blast Radius: 2
+
+Critical Systems Accessible:
+0
+
+Investigation Recommended.
+",No immediate action required,1,"['BI_Tool', 'Admin_Console', 'Email_Archive', 'File_Share', 'SIEM', 'GL_System', 'Customer_Vault', 'PROD_DB']","['sql_query', 'export_data', 'admin_operation', 'file_access']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0045
+
+User ID: USR00045
+Department: Security
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Metrics:
+- Highest Risk Score: 27
+- Blast Radius: 2
+- Critical Systems: 0
+- Suspicious Events: 9
+
+Observed Resources:
+['BI_Tool', 'Admin_Console', 'Email_Archive', 'File_Share', 'SIEM', 'GL_System', 'Customer_Vault', 'PROD_DB']
+
+Observed Actions:
+['sql_query', 'export_data', 'admin_operation', 'file_access']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00046,Support,user,15,41,31.133333333333333,1,5,MEDIUM,INC-0046,Suspicious Activity,"
+Incident ID: INC-0046
+
+User: USR00046
+Department: Support
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Summary:
+User generated 15 suspicious events.
+
+Highest observed risk score: 41
+
+Blast Radius: 5
+
+Critical Systems Accessible:
+1
+
+Investigation Recommended.
+",Monitor and validate business justification,2,"['SIEM', 'Admin_Console', 'HRIS', 'Email_Archive', 'Customer_Vault', 'File_Share', 'Data_Lake', 'GL_System']","['sql_query', 'export_data', 'admin_operation', 'api_call']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0046
+
+User ID: USR00046
+Department: Support
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Metrics:
+- Highest Risk Score: 41
+- Blast Radius: 5
+- Critical Systems: 1
+- Suspicious Events: 15
+
+Observed Resources:
+['SIEM', 'Admin_Console', 'HRIS', 'Email_Archive', 'Customer_Vault', 'File_Share', 'Data_Lake', 'GL_System']
+
+Observed Actions:
+['sql_query', 'export_data', 'admin_operation', 'api_call']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00047,Engineering,power-user,15,42,31.666666666666668,0,4,LOW,INC-0047,Suspicious Activity,"
+Incident ID: INC-0047
+
+User: USR00047
+Department: Engineering
+Privilege Level: power-user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Summary:
+User generated 15 suspicious events.
+
+Highest observed risk score: 42
+
+Blast Radius: 4
+
+Critical Systems Accessible:
+0
+
+Investigation Recommended.
+",No immediate action required,1,"['Data_Lake', 'SIEM', 'HRIS', 'GL_System', 'PROD_DB', 'BI_Tool', 'File_Share']","['export_data', 'sql_query', 'admin_operation', 'login', 'file_access', 'api_call']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0047
+
+User ID: USR00047
+Department: Engineering
+Privilege Level: power-user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Metrics:
+- Highest Risk Score: 42
+- Blast Radius: 4
+- Critical Systems: 0
+- Suspicious Events: 15
+
+Observed Resources:
+['Data_Lake', 'SIEM', 'HRIS', 'GL_System', 'PROD_DB', 'BI_Tool', 'File_Share']
+
+Observed Actions:
+['export_data', 'sql_query', 'admin_operation', 'login', 'file_access', 'api_call']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00048,Compliance,user,19,39,23.57894736842105,0,2,LOW,INC-0048,Suspicious Activity,"
+Incident ID: INC-0048
+
+User: USR00048
+Department: Compliance
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Summary:
+User generated 19 suspicious events.
+
+Highest observed risk score: 39
+
+Blast Radius: 2
+
+Critical Systems Accessible:
+0
+
+Investigation Recommended.
+",No immediate action required,1,"['GL_System', 'File_Share', 'HRIS', 'Admin_Console', 'BI_Tool', 'SIEM', 'PROD_DB', 'Email_Archive', 'Data_Lake']","['export_data', 'login', 'api_call', 'admin_operation', 'sql_query', 'file_access']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0048
+
+User ID: USR00048
+Department: Compliance
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Metrics:
+- Highest Risk Score: 39
+- Blast Radius: 2
+- Critical Systems: 0
+- Suspicious Events: 19
+
+Observed Resources:
+['GL_System', 'File_Share', 'HRIS', 'Admin_Console', 'BI_Tool', 'SIEM', 'PROD_DB', 'Email_Archive', 'Data_Lake']
+
+Observed Actions:
+['export_data', 'login', 'api_call', 'admin_operation', 'sql_query', 'file_access']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00049,Engineering,user,16,36,26.1875,1,6,LOW,INC-0049,Suspicious Activity,"
+Incident ID: INC-0049
+
+User: USR00049
+Department: Engineering
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Summary:
+User generated 16 suspicious events.
+
+Highest observed risk score: 36
+
+Blast Radius: 6
+
+Critical Systems Accessible:
+1
+
+Investigation Recommended.
+",No immediate action required,1,"['PROD_DB', 'BI_Tool', 'Email_Archive', 'GL_System', 'HRIS', 'Customer_Vault', 'Data_Lake', 'File_Share']","['sql_query', 'login', 'export_data', 'file_access', 'admin_operation', 'api_call']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0049
+
+User ID: USR00049
+Department: Engineering
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Metrics:
+- Highest Risk Score: 36
+- Blast Radius: 6
+- Critical Systems: 1
+- Suspicious Events: 16
+
+Observed Resources:
+['PROD_DB', 'BI_Tool', 'Email_Archive', 'GL_System', 'HRIS', 'Customer_Vault', 'Data_Lake', 'File_Share']
+
+Observed Actions:
+['sql_query', 'login', 'export_data', 'file_access', 'admin_operation', 'api_call']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00050,HR,user,14,39,19.714285714285715,0,1,LOW,INC-0050,Suspicious Activity,"
+Incident ID: INC-0050
+
+User: USR00050
+Department: HR
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Summary:
+User generated 14 suspicious events.
+
+Highest observed risk score: 39
+
+Blast Radius: 1
+
+Critical Systems Accessible:
+0
+
+Investigation Recommended.
+",No immediate action required,1,"['File_Share', 'Email_Archive', 'Customer_Vault', 'SIEM', 'HRIS', 'PROD_DB', 'Data_Lake', 'BI_Tool', 'GL_System']","['api_call', 'export_data', 'admin_operation', 'login', 'file_access', 'sql_query']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0050
+
+User ID: USR00050
+Department: HR
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Metrics:
+- Highest Risk Score: 39
+- Blast Radius: 1
+- Critical Systems: 0
+- Suspicious Events: 14
+
+Observed Resources:
+['File_Share', 'Email_Archive', 'Customer_Vault', 'SIEM', 'HRIS', 'PROD_DB', 'Data_Lake', 'BI_Tool', 'GL_System']
+
+Observed Actions:
+['api_call', 'export_data', 'admin_operation', 'login', 'file_access', 'sql_query']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00051,Executive,user,9,22,15.222222222222221,0,2,LOW,INC-0051,Suspicious Activity,"
+Incident ID: INC-0051
+
+User: USR00051
+Department: Executive
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Summary:
+User generated 9 suspicious events.
+
+Highest observed risk score: 22
+
+Blast Radius: 2
+
+Critical Systems Accessible:
+0
+
+Investigation Recommended.
+",No immediate action required,1,"['HRIS', 'Email_Archive', 'Data_Lake', 'File_Share', 'SIEM']","['sql_query', 'export_data', 'api_call', 'file_access', 'admin_operation']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0051
+
+User ID: USR00051
+Department: Executive
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Metrics:
+- Highest Risk Score: 22
+- Blast Radius: 2
+- Critical Systems: 0
+- Suspicious Events: 9
+
+Observed Resources:
+['HRIS', 'Email_Archive', 'Data_Lake', 'File_Share', 'SIEM']
+
+Observed Actions:
+['sql_query', 'export_data', 'api_call', 'file_access', 'admin_operation']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00052,Engineering,user,7,46,36.57142857142857,1,5,MEDIUM,INC-0052,Suspicious Activity,"
+Incident ID: INC-0052
+
+User: USR00052
+Department: Engineering
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Summary:
+User generated 7 suspicious events.
+
+Highest observed risk score: 46
+
+Blast Radius: 5
+
+Critical Systems Accessible:
+1
+
+Investigation Recommended.
+",Monitor and validate business justification,2,"['HRIS', 'BI_Tool', 'GL_System', 'Customer_Vault', 'PROD_DB']","['admin_operation', 'export_data', 'file_access', 'login', 'sql_query']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0052
+
+User ID: USR00052
+Department: Engineering
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Metrics:
+- Highest Risk Score: 46
+- Blast Radius: 5
+- Critical Systems: 1
+- Suspicious Events: 7
+
+Observed Resources:
+['HRIS', 'BI_Tool', 'GL_System', 'Customer_Vault', 'PROD_DB']
+
+Observed Actions:
+['admin_operation', 'export_data', 'file_access', 'login', 'sql_query']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00053,Engineering,user,18,40,29.22222222222222,2,10,MEDIUM,INC-0053,Critical Asset Exposure,"
+Incident ID: INC-0053
+
+User: USR00053
+Department: Engineering
+Privilege Level: user
+
+Assessment: Critical Asset Exposure
+Severity: MEDIUM
+
+Summary:
+User generated 18 suspicious events.
+
+Highest observed risk score: 40
+
+Blast Radius: 10
+
+Critical Systems Accessible:
+2
+
+Investigation Recommended.
+",Monitor and validate business justification,2,"['PROD_DB', 'Customer_Vault', 'BI_Tool', 'File_Share', 'GL_System', 'Email_Archive', 'HRIS', 'Data_Lake']","['export_data', 'admin_operation', 'api_call', 'login', 'sql_query', 'file_access']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0053
+
+User ID: USR00053
+Department: Engineering
+Privilege Level: user
+
+Assessment: Critical Asset Exposure
+Severity: MEDIUM
+
+Metrics:
+- Highest Risk Score: 40
+- Blast Radius: 10
+- Critical Systems: 2
+- Suspicious Events: 18
+
+Observed Resources:
+['PROD_DB', 'Customer_Vault', 'BI_Tool', 'File_Share', 'GL_System', 'Email_Archive', 'HRIS', 'Data_Lake']
+
+Observed Actions:
+['export_data', 'admin_operation', 'api_call', 'login', 'sql_query', 'file_access']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00054,Support,user,17,35,23.941176470588236,1,5,LOW,INC-0054,Suspicious Activity,"
+Incident ID: INC-0054
+
+User: USR00054
+Department: Support
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Summary:
+User generated 17 suspicious events.
+
+Highest observed risk score: 35
+
+Blast Radius: 5
+
+Critical Systems Accessible:
+1
+
+Investigation Recommended.
+",No immediate action required,1,"['HRIS', 'File_Share', 'BI_Tool', 'GL_System', 'PROD_DB', 'Customer_Vault', 'Admin_Console', 'Email_Archive', 'SIEM', 'Data_Lake']","['sql_query', 'api_call', 'file_access', 'login', 'export_data', 'admin_operation']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0054
+
+User ID: USR00054
+Department: Support
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Metrics:
+- Highest Risk Score: 35
+- Blast Radius: 5
+- Critical Systems: 1
+- Suspicious Events: 17
+
+Observed Resources:
+['HRIS', 'File_Share', 'BI_Tool', 'GL_System', 'PROD_DB', 'Customer_Vault', 'Admin_Console', 'Email_Archive', 'SIEM', 'Data_Lake']
+
+Observed Actions:
+['sql_query', 'api_call', 'file_access', 'login', 'export_data', 'admin_operation']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00055,Sales,user,13,43,30.46153846153846,0,1,LOW,INC-0055,Suspicious Activity,"
+Incident ID: INC-0055
+
+User: USR00055
+Department: Sales
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Summary:
+User generated 13 suspicious events.
+
+Highest observed risk score: 43
+
+Blast Radius: 1
+
+Critical Systems Accessible:
+0
+
+Investigation Recommended.
+",No immediate action required,1,"['SIEM', 'GL_System', 'Admin_Console', 'PROD_DB', 'BI_Tool', 'Data_Lake', 'Email_Archive', 'HRIS']","['sql_query', 'admin_operation', 'export_data', 'login', 'api_call', 'file_access']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0055
+
+User ID: USR00055
+Department: Sales
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Metrics:
+- Highest Risk Score: 43
+- Blast Radius: 1
+- Critical Systems: 0
+- Suspicious Events: 13
+
+Observed Resources:
+['SIEM', 'GL_System', 'Admin_Console', 'PROD_DB', 'BI_Tool', 'Data_Lake', 'Email_Archive', 'HRIS']
+
+Observed Actions:
+['sql_query', 'admin_operation', 'export_data', 'login', 'api_call', 'file_access']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00056,Compliance,user,15,52,31.066666666666666,0,2,MEDIUM,INC-0056,Suspicious Activity,"
+Incident ID: INC-0056
+
+User: USR00056
+Department: Compliance
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Summary:
+User generated 15 suspicious events.
+
+Highest observed risk score: 52
+
+Blast Radius: 2
+
+Critical Systems Accessible:
+0
+
+Investigation Recommended.
+",Monitor and validate business justification,2,"['Admin_Console', 'SIEM', 'File_Share', 'GL_System', 'PROD_DB', 'Data_Lake', 'HRIS']","['sql_query', 'admin_operation', 'login', 'export_data', 'file_access']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0056
+
+User ID: USR00056
+Department: Compliance
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Metrics:
+- Highest Risk Score: 52
+- Blast Radius: 2
+- Critical Systems: 0
+- Suspicious Events: 15
+
+Observed Resources:
+['Admin_Console', 'SIEM', 'File_Share', 'GL_System', 'PROD_DB', 'Data_Lake', 'HRIS']
+
+Observed Actions:
+['sql_query', 'admin_operation', 'login', 'export_data', 'file_access']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00057,Sales,admin,16,56,46.375,3,20,CRITICAL,INC-0057,Privilege Abuse Risk,"
+Incident ID: INC-0057
+
+User: USR00057
+Department: Sales
+Privilege Level: admin
+
+Assessment: Privilege Abuse Risk
+Severity: CRITICAL
+
+Summary:
+User generated 16 suspicious events.
+
+Highest observed risk score: 56
+
+Blast Radius: 20
+
+Critical Systems Accessible:
+3
+
+Investigation Recommended.
+",Immediate investigation and temporary access review,4,"['File_Share', 'Customer_Vault', 'Email_Archive', 'PROD_DB', 'Admin_Console', 'SIEM', 'Data_Lake', 'BI_Tool', 'HRIS']","['export_data', 'sql_query', 'login', 'file_access', 'admin_operation', 'api_call']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0057
+
+User ID: USR00057
+Department: Sales
+Privilege Level: admin
+
+Assessment: Privilege Abuse Risk
+Severity: CRITICAL
+
+Metrics:
+- Highest Risk Score: 56
+- Blast Radius: 20
+- Critical Systems: 3
+- Suspicious Events: 16
+
+Observed Resources:
+['File_Share', 'Customer_Vault', 'Email_Archive', 'PROD_DB', 'Admin_Console', 'SIEM', 'Data_Lake', 'BI_Tool', 'HRIS']
+
+Observed Actions:
+['export_data', 'sql_query', 'login', 'file_access', 'admin_operation', 'api_call']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+","**Incident ID: INC-0057**
+
+---
+
+### 1. Executive Summary
+
+A Critical privilege abuse incident has been detected involving user USR00057, a Sales department employee, who holds highly atypical administrative privileges. The user executed a series of suspicious actions, including data exports, SQL queries, administrative operations, and API calls across multiple critical and sensitive systems such as Customer_Vault, PROD_DB, Admin_Console, SIEM, and HRIS. The incident indicates a high risk of sensitive data exfiltration and potential system compromise, warranting immediate and comprehensive response.
+
+---
+
+### 2. Evidence and Indicators
+
+*   **User Context Anomaly:** USR00057 (Sales Department) assigned/holding `admin` privilege level, which is a significant role misalignment.
+*   **Critical System Access:** Unauthorized access to and actions on critical systems including `Customer_Vault`, `PROD_DB`, `Admin_Console`, `SIEM`, and `HRIS`.
+*   **Suspicious Actions:** Execution of `export_data`, `sql_query`, `admin_operation`, and `api_call` activities, inconsistent with a typical Sales role.
+*   **Broad Engagement:** Interaction with multiple sensitive data repositories including `File_Share`, `Email_Archive`, `Data_Lake`, and `BI_Tool`.
+*   **High Risk Metrics:** Elevated risk score (56), wide blast radius (20 systems/data types), impact on 3 critical systems, and 16 distinct suspicious events.
+
+---
+
+### 3. Potential Business Impact
+
+*   **Data Breach & Exfiltration:** High probability of exfiltration of sensitive customer data, proprietary business intelligence, financial records, and employee PII, leading to regulatory non-compliance (e.g., GDPR, CCPA).
+*   **Reputational Damage:** Significant loss of customer trust and brand damage due to compromised sensitive information.
+*   **Operational Disruption:** Potential for unauthorized changes or sabotage via `Admin_Console` or `SIEM` manipulation, impairing operational integrity and incident response capabilities.
+*   **Financial Loss:** Costs associated with incident response, forensic investigation, legal fees, potential regulatory fines, and customer compensation.
+*   **Competitive Disadvantage:** Exposure of trade secrets, sales strategies, or product development information.
+
+---
+
+### 4. Recommended Remediation Actions
+
+1.  **Immediate Containment:**
+    *   **Disable Account:** Immediately disable or suspend USR00057's user account across all systems.
+    *   **Revoke Privileges:** Remove all administrative and excessive privileges assigned to USR00057.
+    *   **Session Termination:** Terminate all active sessions for USR00057.
+2.  **Forensic Investigation:**
+    *   **Endpoint Analysis:** Conduct a full forensic analysis of USR00057's endpoints to identify exfiltrated data, persistence mechanisms, or additional compromise.
+    *   **Log Review:** Thoroughly review all logs from accessed systems (`Customer_Vault`, `PROD_DB`, `Admin_Console`, `SIEM`, `HRIS`, `File_Share`, `Email_Archive`, `Data_Lake`, `BI_Tool`) to determine the exact scope of data accessed, modified, or exfiltrated.
+    *   **Privilege Source:** Investigate how USR00057 acquired `admin` privileges.
+3.  **Eradication & Recovery:**
+    *   **Threat Removal:** Identify and remove any unauthorized backdoors, configurations, or changes made via `admin_operation` or `api_call`.
+    *   **Data Integrity Check:** Validate data integrity on affected systems.
+    *   **System Restore:** Restore any compromised systems or data to a known good state if integrity is compromised.
+4.  **Post-Incident Hardening:**
+    *   **Principle of Least Privilege (PoLP):** Implement and enforce strict PoLP across the organization, eliminating unnecessary administrative privileges for non-IT personnel.
+    *   **Access Review & Audit:** Conduct an urgent audit of all `admin` accounts and roles, validating necessity and appropriate assignment.
+    *   **Enhanced Monitoring:** Implement enhanced User Behavior Analytics (UBA) and alert rules for unusual access patterns, data export activities, and administrative operations.
+    *   **Security Awareness:** Reinforce security awareness training on privilege management and data handling for all employees.
+
+---
+
+### 5. Priority Level
+
+**CRITICAL**"
+USR00058,Finance,user,5,30,22.8,1,5,LOW,INC-0058,Suspicious Activity,"
+Incident ID: INC-0058
+
+User: USR00058
+Department: Finance
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Summary:
+User generated 5 suspicious events.
+
+Highest observed risk score: 30
+
+Blast Radius: 5
+
+Critical Systems Accessible:
+1
+
+Investigation Recommended.
+",No immediate action required,1,"['GL_System', 'HRIS', 'Data_Lake', 'Email_Archive', 'BI_Tool']","['api_call', 'login', 'file_access', 'sql_query']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0058
+
+User ID: USR00058
+Department: Finance
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Metrics:
+- Highest Risk Score: 30
+- Blast Radius: 5
+- Critical Systems: 1
+- Suspicious Events: 5
+
+Observed Resources:
+['GL_System', 'HRIS', 'Data_Lake', 'Email_Archive', 'BI_Tool']
+
+Observed Actions:
+['api_call', 'login', 'file_access', 'sql_query']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00059,Finance,power-user,13,54,43.92307692307692,1,10,MEDIUM,INC-0059,Suspicious Activity,"
+Incident ID: INC-0059
+
+User: USR00059
+Department: Finance
+Privilege Level: power-user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Summary:
+User generated 13 suspicious events.
+
+Highest observed risk score: 54
+
+Blast Radius: 10
+
+Critical Systems Accessible:
+1
+
+Investigation Recommended.
+",Monitor and validate business justification,2,"['Admin_Console', 'PROD_DB', 'Email_Archive', 'HRIS', 'Customer_Vault', 'Data_Lake']","['sql_query', 'file_access', 'api_call', 'export_data']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0059
+
+User ID: USR00059
+Department: Finance
+Privilege Level: power-user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Metrics:
+- Highest Risk Score: 54
+- Blast Radius: 10
+- Critical Systems: 1
+- Suspicious Events: 13
+
+Observed Resources:
+['Admin_Console', 'PROD_DB', 'Email_Archive', 'HRIS', 'Customer_Vault', 'Data_Lake']
+
+Observed Actions:
+['sql_query', 'file_access', 'api_call', 'export_data']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00060,Sales,power-user,12,50,37.333333333333336,2,14,HIGH,INC-0060,Critical Asset Exposure,"
+Incident ID: INC-0060
+
+User: USR00060
+Department: Sales
+Privilege Level: power-user
+
+Assessment: Critical Asset Exposure
+Severity: HIGH
+
+Summary:
+User generated 12 suspicious events.
+
+Highest observed risk score: 50
+
+Blast Radius: 14
+
+Critical Systems Accessible:
+2
+
+Investigation Recommended.
+",Security team review within 24 hours,3,"['PROD_DB', 'HRIS', 'Admin_Console', 'Data_Lake', 'GL_System', 'Customer_Vault']","['login', 'file_access', 'admin_operation', 'export_data', 'sql_query', 'api_call']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0060
+
+User ID: USR00060
+Department: Sales
+Privilege Level: power-user
+
+Assessment: Critical Asset Exposure
+Severity: HIGH
+
+Metrics:
+- Highest Risk Score: 50
+- Blast Radius: 14
+- Critical Systems: 2
+- Suspicious Events: 12
+
+Observed Resources:
+['PROD_DB', 'HRIS', 'Admin_Console', 'Data_Lake', 'GL_System', 'Customer_Vault']
+
+Observed Actions:
+['login', 'file_access', 'admin_operation', 'export_data', 'sql_query', 'api_call']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00061,Support,user,12,42,29.666666666666668,1,6,MEDIUM,INC-0061,Suspicious Activity,"
+Incident ID: INC-0061
+
+User: USR00061
+Department: Support
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Summary:
+User generated 12 suspicious events.
+
+Highest observed risk score: 42
+
+Blast Radius: 6
+
+Critical Systems Accessible:
+1
+
+Investigation Recommended.
+",Monitor and validate business justification,2,"['SIEM', 'Customer_Vault', 'Admin_Console', 'BI_Tool', 'Email_Archive', 'PROD_DB', 'HRIS', 'File_Share', 'GL_System']","['file_access', 'export_data', 'sql_query', 'api_call', 'login']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0061
+
+User ID: USR00061
+Department: Support
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Metrics:
+- Highest Risk Score: 42
+- Blast Radius: 6
+- Critical Systems: 1
+- Suspicious Events: 12
+
+Observed Resources:
+['SIEM', 'Customer_Vault', 'Admin_Console', 'BI_Tool', 'Email_Archive', 'PROD_DB', 'HRIS', 'File_Share', 'GL_System']
+
+Observed Actions:
+['file_access', 'export_data', 'sql_query', 'api_call', 'login']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00062,Marketing,power-user,13,40,29.23076923076923,1,9,MEDIUM,INC-0062,Suspicious Activity,"
+Incident ID: INC-0062
+
+User: USR00062
+Department: Marketing
+Privilege Level: power-user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Summary:
+User generated 13 suspicious events.
+
+Highest observed risk score: 40
+
+Blast Radius: 9
+
+Critical Systems Accessible:
+1
+
+Investigation Recommended.
+",Monitor and validate business justification,2,"['File_Share', 'SIEM', 'Email_Archive', 'HRIS', 'BI_Tool', 'Admin_Console']","['api_call', 'admin_operation', 'file_access', 'export_data', 'sql_query']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0062
+
+User ID: USR00062
+Department: Marketing
+Privilege Level: power-user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Metrics:
+- Highest Risk Score: 40
+- Blast Radius: 9
+- Critical Systems: 1
+- Suspicious Events: 13
+
+Observed Resources:
+['File_Share', 'SIEM', 'Email_Archive', 'HRIS', 'BI_Tool', 'Admin_Console']
+
+Observed Actions:
+['api_call', 'admin_operation', 'file_access', 'export_data', 'sql_query']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00063,Sales,power-user,13,51,36.15384615384615,0,4,MEDIUM,INC-0063,Suspicious Activity,"
+Incident ID: INC-0063
+
+User: USR00063
+Department: Sales
+Privilege Level: power-user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Summary:
+User generated 13 suspicious events.
+
+Highest observed risk score: 51
+
+Blast Radius: 4
+
+Critical Systems Accessible:
+0
+
+Investigation Recommended.
+",Monitor and validate business justification,2,"['Admin_Console', 'File_Share', 'Customer_Vault', 'PROD_DB', 'SIEM', 'HRIS', 'Data_Lake']","['api_call', 'admin_operation', 'login', 'export_data', 'file_access', 'sql_query']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0063
+
+User ID: USR00063
+Department: Sales
+Privilege Level: power-user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Metrics:
+- Highest Risk Score: 51
+- Blast Radius: 4
+- Critical Systems: 0
+- Suspicious Events: 13
+
+Observed Resources:
+['Admin_Console', 'File_Share', 'Customer_Vault', 'PROD_DB', 'SIEM', 'HRIS', 'Data_Lake']
+
+Observed Actions:
+['api_call', 'admin_operation', 'login', 'export_data', 'file_access', 'sql_query']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00064,HR,user,4,37,27.5,0,1,LOW,INC-0064,Suspicious Activity,"
+Incident ID: INC-0064
+
+User: USR00064
+Department: HR
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Summary:
+User generated 4 suspicious events.
+
+Highest observed risk score: 37
+
+Blast Radius: 1
+
+Critical Systems Accessible:
+0
+
+Investigation Recommended.
+",No immediate action required,1,"['BI_Tool', 'Admin_Console', 'HRIS', 'Customer_Vault']","['api_call', 'file_access', 'admin_operation', 'export_data']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0064
+
+User ID: USR00064
+Department: HR
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Metrics:
+- Highest Risk Score: 37
+- Blast Radius: 1
+- Critical Systems: 0
+- Suspicious Events: 4
+
+Observed Resources:
+['BI_Tool', 'Admin_Console', 'HRIS', 'Customer_Vault']
+
+Observed Actions:
+['api_call', 'file_access', 'admin_operation', 'export_data']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00065,Marketing,user,8,39,21.375,1,6,MEDIUM,INC-0065,Suspicious Activity,"
+Incident ID: INC-0065
+
+User: USR00065
+Department: Marketing
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Summary:
+User generated 8 suspicious events.
+
+Highest observed risk score: 39
+
+Blast Radius: 6
+
+Critical Systems Accessible:
+1
+
+Investigation Recommended.
+",Monitor and validate business justification,2,"['Data_Lake', 'Email_Archive', 'File_Share', 'SIEM', 'Admin_Console', 'Customer_Vault', 'GL_System']","['file_access', 'admin_operation', 'api_call', 'login', 'export_data']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0065
+
+User ID: USR00065
+Department: Marketing
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Metrics:
+- Highest Risk Score: 39
+- Blast Radius: 6
+- Critical Systems: 1
+- Suspicious Events: 8
+
+Observed Resources:
+['Data_Lake', 'Email_Archive', 'File_Share', 'SIEM', 'Admin_Console', 'Customer_Vault', 'GL_System']
+
+Observed Actions:
+['file_access', 'admin_operation', 'api_call', 'login', 'export_data']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00066,Security,user,14,45,22.214285714285715,1,5,MEDIUM,INC-0066,Suspicious Activity,"
+Incident ID: INC-0066
+
+User: USR00066
+Department: Security
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Summary:
+User generated 14 suspicious events.
+
+Highest observed risk score: 45
+
+Blast Radius: 5
+
+Critical Systems Accessible:
+1
+
+Investigation Recommended.
+",Monitor and validate business justification,2,"['PROD_DB', 'SIEM', 'HRIS', 'Data_Lake', 'Email_Archive', 'GL_System', 'File_Share', 'Admin_Console']","['file_access', 'login', 'sql_query', 'admin_operation', 'export_data']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0066
+
+User ID: USR00066
+Department: Security
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Metrics:
+- Highest Risk Score: 45
+- Blast Radius: 5
+- Critical Systems: 1
+- Suspicious Events: 14
+
+Observed Resources:
+['PROD_DB', 'SIEM', 'HRIS', 'Data_Lake', 'Email_Archive', 'GL_System', 'File_Share', 'Admin_Console']
+
+Observed Actions:
+['file_access', 'login', 'sql_query', 'admin_operation', 'export_data']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00067,Marketing,user,13,58,36.30769230769231,2,10,HIGH,INC-0067,Critical Asset Exposure,"
+Incident ID: INC-0067
+
+User: USR00067
+Department: Marketing
+Privilege Level: user
+
+Assessment: Critical Asset Exposure
+Severity: HIGH
+
+Summary:
+User generated 13 suspicious events.
+
+Highest observed risk score: 58
+
+Blast Radius: 10
+
+Critical Systems Accessible:
+2
+
+Investigation Recommended.
+",Security team review within 24 hours,3,"['SIEM', 'Data_Lake', 'Email_Archive', 'BI_Tool', 'GL_System', 'PROD_DB', 'File_Share']","['admin_operation', 'api_call', 'login', 'sql_query', 'export_data', 'file_access']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0067
+
+User ID: USR00067
+Department: Marketing
+Privilege Level: user
+
+Assessment: Critical Asset Exposure
+Severity: HIGH
+
+Metrics:
+- Highest Risk Score: 58
+- Blast Radius: 10
+- Critical Systems: 2
+- Suspicious Events: 13
+
+Observed Resources:
+['SIEM', 'Data_Lake', 'Email_Archive', 'BI_Tool', 'GL_System', 'PROD_DB', 'File_Share']
+
+Observed Actions:
+['admin_operation', 'api_call', 'login', 'sql_query', 'export_data', 'file_access']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00068,Support,admin,7,50,40.0,3,20,HIGH,INC-0068,Privilege Abuse Risk,"
+Incident ID: INC-0068
+
+User: USR00068
+Department: Support
+Privilege Level: admin
+
+Assessment: Privilege Abuse Risk
+Severity: HIGH
+
+Summary:
+User generated 7 suspicious events.
+
+Highest observed risk score: 50
+
+Blast Radius: 20
+
+Critical Systems Accessible:
+3
+
+Investigation Recommended.
+",Security team review within 24 hours,3,"['PROD_DB', 'BI_Tool', 'Email_Archive', 'Admin_Console']","['api_call', 'export_data', 'admin_operation', 'file_access', 'sql_query']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0068
+
+User ID: USR00068
+Department: Support
+Privilege Level: admin
+
+Assessment: Privilege Abuse Risk
+Severity: HIGH
+
+Metrics:
+- Highest Risk Score: 50
+- Blast Radius: 20
+- Critical Systems: 3
+- Suspicious Events: 7
+
+Observed Resources:
+['PROD_DB', 'BI_Tool', 'Email_Archive', 'Admin_Console']
+
+Observed Actions:
+['api_call', 'export_data', 'admin_operation', 'file_access', 'sql_query']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00069,HR,user,9,22,13.222222222222221,0,2,LOW,INC-0069,Suspicious Activity,"
+Incident ID: INC-0069
+
+User: USR00069
+Department: HR
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Summary:
+User generated 9 suspicious events.
+
+Highest observed risk score: 22
+
+Blast Radius: 2
+
+Critical Systems Accessible:
+0
+
+Investigation Recommended.
+",No immediate action required,1,"['HRIS', 'BI_Tool', 'GL_System', 'Email_Archive']","['file_access', 'login', 'api_call', 'admin_operation', 'export_data']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0069
+
+User ID: USR00069
+Department: HR
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Metrics:
+- Highest Risk Score: 22
+- Blast Radius: 2
+- Critical Systems: 0
+- Suspicious Events: 9
+
+Observed Resources:
+['HRIS', 'BI_Tool', 'GL_System', 'Email_Archive']
+
+Observed Actions:
+['file_access', 'login', 'api_call', 'admin_operation', 'export_data']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00070,IT,power-user,13,49,28.076923076923077,1,8,MEDIUM,INC-0070,Suspicious Activity,"
+Incident ID: INC-0070
+
+User: USR00070
+Department: IT
+Privilege Level: power-user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Summary:
+User generated 13 suspicious events.
+
+Highest observed risk score: 49
+
+Blast Radius: 8
+
+Critical Systems Accessible:
+1
+
+Investigation Recommended.
+",Monitor and validate business justification,2,"['Customer_Vault', 'Email_Archive', 'SIEM', 'Admin_Console', 'Data_Lake', 'PROD_DB', 'HRIS', 'File_Share']","['admin_operation', 'export_data', 'file_access', 'login', 'sql_query', 'api_call']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0070
+
+User ID: USR00070
+Department: IT
+Privilege Level: power-user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Metrics:
+- Highest Risk Score: 49
+- Blast Radius: 8
+- Critical Systems: 1
+- Suspicious Events: 13
+
+Observed Resources:
+['Customer_Vault', 'Email_Archive', 'SIEM', 'Admin_Console', 'Data_Lake', 'PROD_DB', 'HRIS', 'File_Share']
+
+Observed Actions:
+['admin_operation', 'export_data', 'file_access', 'login', 'sql_query', 'api_call']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00071,HR,user,12,36,29.25,1,6,LOW,INC-0071,Suspicious Activity,"
+Incident ID: INC-0071
+
+User: USR00071
+Department: HR
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Summary:
+User generated 12 suspicious events.
+
+Highest observed risk score: 36
+
+Blast Radius: 6
+
+Critical Systems Accessible:
+1
+
+Investigation Recommended.
+",No immediate action required,1,"['BI_Tool', 'PROD_DB', 'SIEM', 'Email_Archive', 'Admin_Console', 'Customer_Vault', 'GL_System', 'Data_Lake', 'File_Share']","['export_data', 'api_call', 'login', 'admin_operation', 'sql_query', 'file_access']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0071
+
+User ID: USR00071
+Department: HR
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Metrics:
+- Highest Risk Score: 36
+- Blast Radius: 6
+- Critical Systems: 1
+- Suspicious Events: 12
+
+Observed Resources:
+['BI_Tool', 'PROD_DB', 'SIEM', 'Email_Archive', 'Admin_Console', 'Customer_Vault', 'GL_System', 'Data_Lake', 'File_Share']
+
+Observed Actions:
+['export_data', 'api_call', 'login', 'admin_operation', 'sql_query', 'file_access']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00072,Legal,user,5,24,13.2,0,1,LOW,INC-0072,Suspicious Activity,"
+Incident ID: INC-0072
+
+User: USR00072
+Department: Legal
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Summary:
+User generated 5 suspicious events.
+
+Highest observed risk score: 24
+
+Blast Radius: 1
+
+Critical Systems Accessible:
+0
+
+Investigation Recommended.
+",No immediate action required,1,"['Email_Archive', 'File_Share', 'Data_Lake', 'GL_System', 'SIEM']","['sql_query', 'api_call', 'login', 'export_data']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0072
+
+User ID: USR00072
+Department: Legal
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Metrics:
+- Highest Risk Score: 24
+- Blast Radius: 1
+- Critical Systems: 0
+- Suspicious Events: 5
+
+Observed Resources:
+['Email_Archive', 'File_Share', 'Data_Lake', 'GL_System', 'SIEM']
+
+Observed Actions:
+['sql_query', 'api_call', 'login', 'export_data']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00073,Security,user,7,30,17.714285714285715,0,2,LOW,INC-0073,Suspicious Activity,"
+Incident ID: INC-0073
+
+User: USR00073
+Department: Security
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Summary:
+User generated 7 suspicious events.
+
+Highest observed risk score: 30
+
+Blast Radius: 2
+
+Critical Systems Accessible:
+0
+
+Investigation Recommended.
+",No immediate action required,1,"['Data_Lake', 'PROD_DB', 'SIEM', 'BI_Tool', 'Admin_Console']","['login', 'admin_operation', 'sql_query', 'api_call', 'export_data', 'file_access']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0073
+
+User ID: USR00073
+Department: Security
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Metrics:
+- Highest Risk Score: 30
+- Blast Radius: 2
+- Critical Systems: 0
+- Suspicious Events: 7
+
+Observed Resources:
+['Data_Lake', 'PROD_DB', 'SIEM', 'BI_Tool', 'Admin_Console']
+
+Observed Actions:
+['login', 'admin_operation', 'sql_query', 'api_call', 'export_data', 'file_access']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00074,Security,user,9,40,23.555555555555557,2,10,MEDIUM,INC-0074,Critical Asset Exposure,"
+Incident ID: INC-0074
+
+User: USR00074
+Department: Security
+Privilege Level: user
+
+Assessment: Critical Asset Exposure
+Severity: MEDIUM
+
+Summary:
+User generated 9 suspicious events.
+
+Highest observed risk score: 40
+
+Blast Radius: 10
+
+Critical Systems Accessible:
+2
+
+Investigation Recommended.
+",Monitor and validate business justification,2,"['Data_Lake', 'Customer_Vault', 'BI_Tool', 'Admin_Console', 'GL_System', 'Email_Archive']","['file_access', 'admin_operation', 'sql_query', 'login', 'export_data']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0074
+
+User ID: USR00074
+Department: Security
+Privilege Level: user
+
+Assessment: Critical Asset Exposure
+Severity: MEDIUM
+
+Metrics:
+- Highest Risk Score: 40
+- Blast Radius: 10
+- Critical Systems: 2
+- Suspicious Events: 9
+
+Observed Resources:
+['Data_Lake', 'Customer_Vault', 'BI_Tool', 'Admin_Console', 'GL_System', 'Email_Archive']
+
+Observed Actions:
+['file_access', 'admin_operation', 'sql_query', 'login', 'export_data']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00075,Sales,user,12,43,25.916666666666668,1,5,MEDIUM,INC-0075,Suspicious Activity,"
+Incident ID: INC-0075
+
+User: USR00075
+Department: Sales
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Summary:
+User generated 12 suspicious events.
+
+Highest observed risk score: 43
+
+Blast Radius: 5
+
+Critical Systems Accessible:
+1
+
+Investigation Recommended.
+",Monitor and validate business justification,2,"['PROD_DB', 'GL_System', 'SIEM', 'HRIS', 'Customer_Vault', 'Data_Lake', 'BI_Tool', 'Admin_Console', 'File_Share']","['login', 'sql_query', 'export_data', 'api_call', 'admin_operation']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0075
+
+User ID: USR00075
+Department: Sales
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Metrics:
+- Highest Risk Score: 43
+- Blast Radius: 5
+- Critical Systems: 1
+- Suspicious Events: 12
+
+Observed Resources:
+['PROD_DB', 'GL_System', 'SIEM', 'HRIS', 'Customer_Vault', 'Data_Lake', 'BI_Tool', 'Admin_Console', 'File_Share']
+
+Observed Actions:
+['login', 'sql_query', 'export_data', 'api_call', 'admin_operation']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00076,Finance,user,14,39,23.571428571428573,1,6,MEDIUM,INC-0076,Suspicious Activity,"
+Incident ID: INC-0076
+
+User: USR00076
+Department: Finance
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Summary:
+User generated 14 suspicious events.
+
+Highest observed risk score: 39
+
+Blast Radius: 6
+
+Critical Systems Accessible:
+1
+
+Investigation Recommended.
+",Monitor and validate business justification,2,"['GL_System', 'BI_Tool', 'File_Share', 'Data_Lake', 'Customer_Vault', 'SIEM', 'Admin_Console', 'Email_Archive', 'HRIS']","['sql_query', 'admin_operation', 'file_access', 'login', 'export_data']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0076
+
+User ID: USR00076
+Department: Finance
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Metrics:
+- Highest Risk Score: 39
+- Blast Radius: 6
+- Critical Systems: 1
+- Suspicious Events: 14
+
+Observed Resources:
+['GL_System', 'BI_Tool', 'File_Share', 'Data_Lake', 'Customer_Vault', 'SIEM', 'Admin_Console', 'Email_Archive', 'HRIS']
+
+Observed Actions:
+['sql_query', 'admin_operation', 'file_access', 'login', 'export_data']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00077,Finance,power-user,16,55,36.75,2,13,HIGH,INC-0077,Critical Asset Exposure,"
+Incident ID: INC-0077
+
+User: USR00077
+Department: Finance
+Privilege Level: power-user
+
+Assessment: Critical Asset Exposure
+Severity: HIGH
+
+Summary:
+User generated 16 suspicious events.
+
+Highest observed risk score: 55
+
+Blast Radius: 13
+
+Critical Systems Accessible:
+2
+
+Investigation Recommended.
+",Security team review within 24 hours,3,"['Customer_Vault', 'PROD_DB', 'HRIS', 'Email_Archive', 'BI_Tool', 'GL_System', 'SIEM', 'File_Share', 'Data_Lake']","['admin_operation', 'login', 'api_call', 'file_access', 'sql_query', 'export_data']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0077
+
+User ID: USR00077
+Department: Finance
+Privilege Level: power-user
+
+Assessment: Critical Asset Exposure
+Severity: HIGH
+
+Metrics:
+- Highest Risk Score: 55
+- Blast Radius: 13
+- Critical Systems: 2
+- Suspicious Events: 16
+
+Observed Resources:
+['Customer_Vault', 'PROD_DB', 'HRIS', 'Email_Archive', 'BI_Tool', 'GL_System', 'SIEM', 'File_Share', 'Data_Lake']
+
+Observed Actions:
+['admin_operation', 'login', 'api_call', 'file_access', 'sql_query', 'export_data']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00078,Executive,service-account,11,44,20.818181818181817,0,1,LOW,INC-0078,Suspicious Activity,"
+Incident ID: INC-0078
+
+User: USR00078
+Department: Executive
+Privilege Level: service-account
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Summary:
+User generated 11 suspicious events.
+
+Highest observed risk score: 44
+
+Blast Radius: 1
+
+Critical Systems Accessible:
+0
+
+Investigation Recommended.
+",No immediate action required,1,"['Customer_Vault', 'BI_Tool', 'SIEM', 'Data_Lake', 'File_Share', 'Admin_Console', 'HRIS', 'Email_Archive']","['export_data', 'api_call', 'file_access', 'sql_query', 'admin_operation', 'login']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0078
+
+User ID: USR00078
+Department: Executive
+Privilege Level: service-account
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Metrics:
+- Highest Risk Score: 44
+- Blast Radius: 1
+- Critical Systems: 0
+- Suspicious Events: 11
+
+Observed Resources:
+['Customer_Vault', 'BI_Tool', 'SIEM', 'Data_Lake', 'File_Share', 'Admin_Console', 'HRIS', 'Email_Archive']
+
+Observed Actions:
+['export_data', 'api_call', 'file_access', 'sql_query', 'admin_operation', 'login']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00079,Engineering,user,17,41,30.41176470588235,1,5,MEDIUM,INC-0079,Suspicious Activity,"
+Incident ID: INC-0079
+
+User: USR00079
+Department: Engineering
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Summary:
+User generated 17 suspicious events.
+
+Highest observed risk score: 41
+
+Blast Radius: 5
+
+Critical Systems Accessible:
+1
+
+Investigation Recommended.
+",Monitor and validate business justification,2,"['Customer_Vault', 'BI_Tool', 'Email_Archive', 'SIEM', 'File_Share', 'Admin_Console', 'PROD_DB']","['sql_query', 'login', 'file_access', 'api_call', 'export_data', 'admin_operation']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0079
+
+User ID: USR00079
+Department: Engineering
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Metrics:
+- Highest Risk Score: 41
+- Blast Radius: 5
+- Critical Systems: 1
+- Suspicious Events: 17
+
+Observed Resources:
+['Customer_Vault', 'BI_Tool', 'Email_Archive', 'SIEM', 'File_Share', 'Admin_Console', 'PROD_DB']
+
+Observed Actions:
+['sql_query', 'login', 'file_access', 'api_call', 'export_data', 'admin_operation']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00080,HR,service-account,12,44,27.416666666666668,0,1,LOW,INC-0080,Suspicious Activity,"
+Incident ID: INC-0080
+
+User: USR00080
+Department: HR
+Privilege Level: service-account
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Summary:
+User generated 12 suspicious events.
+
+Highest observed risk score: 44
+
+Blast Radius: 1
+
+Critical Systems Accessible:
+0
+
+Investigation Recommended.
+",No immediate action required,1,"['Customer_Vault', 'BI_Tool', 'Email_Archive', 'Data_Lake', 'HRIS', 'PROD_DB', 'Admin_Console', 'GL_System']","['admin_operation', 'api_call', 'export_data', 'login', 'sql_query']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0080
+
+User ID: USR00080
+Department: HR
+Privilege Level: service-account
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Metrics:
+- Highest Risk Score: 44
+- Blast Radius: 1
+- Critical Systems: 0
+- Suspicious Events: 12
+
+Observed Resources:
+['Customer_Vault', 'BI_Tool', 'Email_Archive', 'Data_Lake', 'HRIS', 'PROD_DB', 'Admin_Console', 'GL_System']
+
+Observed Actions:
+['admin_operation', 'api_call', 'export_data', 'login', 'sql_query']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00081,IT,power-user,10,42,32.5,1,9,MEDIUM,INC-0081,Suspicious Activity,"
+Incident ID: INC-0081
+
+User: USR00081
+Department: IT
+Privilege Level: power-user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Summary:
+User generated 10 suspicious events.
+
+Highest observed risk score: 42
+
+Blast Radius: 9
+
+Critical Systems Accessible:
+1
+
+Investigation Recommended.
+",Monitor and validate business justification,2,"['HRIS', 'Data_Lake', 'BI_Tool', 'PROD_DB', 'GL_System', 'Admin_Console']","['api_call', 'admin_operation', 'sql_query', 'export_data']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0081
+
+User ID: USR00081
+Department: IT
+Privilege Level: power-user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Metrics:
+- Highest Risk Score: 42
+- Blast Radius: 9
+- Critical Systems: 1
+- Suspicious Events: 10
+
+Observed Resources:
+['HRIS', 'Data_Lake', 'BI_Tool', 'PROD_DB', 'GL_System', 'Admin_Console']
+
+Observed Actions:
+['api_call', 'admin_operation', 'sql_query', 'export_data']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00082,Legal,admin,10,53,43.9,2,18,HIGH,INC-0082,Privilege Abuse Risk,"
+Incident ID: INC-0082
+
+User: USR00082
+Department: Legal
+Privilege Level: admin
+
+Assessment: Privilege Abuse Risk
+Severity: HIGH
+
+Summary:
+User generated 10 suspicious events.
+
+Highest observed risk score: 53
+
+Blast Radius: 18
+
+Critical Systems Accessible:
+2
+
+Investigation Recommended.
+",Security team review within 24 hours,3,"['Customer_Vault', 'SIEM', 'Email_Archive', 'BI_Tool', 'GL_System', 'File_Share', 'Data_Lake']","['file_access', 'sql_query', 'admin_operation', 'api_call']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0082
+
+User ID: USR00082
+Department: Legal
+Privilege Level: admin
+
+Assessment: Privilege Abuse Risk
+Severity: HIGH
+
+Metrics:
+- Highest Risk Score: 53
+- Blast Radius: 18
+- Critical Systems: 2
+- Suspicious Events: 10
+
+Observed Resources:
+['Customer_Vault', 'SIEM', 'Email_Archive', 'BI_Tool', 'GL_System', 'File_Share', 'Data_Lake']
+
+Observed Actions:
+['file_access', 'sql_query', 'admin_operation', 'api_call']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00083,Marketing,service-account,9,29,20.11111111111111,1,6,LOW,INC-0083,Suspicious Activity,"
+Incident ID: INC-0083
+
+User: USR00083
+Department: Marketing
+Privilege Level: service-account
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Summary:
+User generated 9 suspicious events.
+
+Highest observed risk score: 29
+
+Blast Radius: 6
+
+Critical Systems Accessible:
+1
+
+Investigation Recommended.
+",No immediate action required,1,"['GL_System', 'HRIS', 'File_Share', 'Customer_Vault', 'Admin_Console', 'BI_Tool']","['export_data', 'file_access', 'sql_query', 'admin_operation', 'api_call']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0083
+
+User ID: USR00083
+Department: Marketing
+Privilege Level: service-account
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Metrics:
+- Highest Risk Score: 29
+- Blast Radius: 6
+- Critical Systems: 1
+- Suspicious Events: 9
+
+Observed Resources:
+['GL_System', 'HRIS', 'File_Share', 'Customer_Vault', 'Admin_Console', 'BI_Tool']
+
+Observed Actions:
+['export_data', 'file_access', 'sql_query', 'admin_operation', 'api_call']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00084,Engineering,admin,7,59,47.857142857142854,1,14,HIGH,INC-0084,Suspicious Activity,"
+Incident ID: INC-0084
+
+User: USR00084
+Department: Engineering
+Privilege Level: admin
+
+Assessment: Suspicious Activity
+Severity: HIGH
+
+Summary:
+User generated 7 suspicious events.
+
+Highest observed risk score: 59
+
+Blast Radius: 14
+
+Critical Systems Accessible:
+1
+
+Investigation Recommended.
+",Security team review within 24 hours,3,"['Data_Lake', 'Admin_Console', 'BI_Tool', 'SIEM']","['sql_query', 'export_data', 'api_call', 'file_access', 'admin_operation']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0084
+
+User ID: USR00084
+Department: Engineering
+Privilege Level: admin
+
+Assessment: Suspicious Activity
+Severity: HIGH
+
+Metrics:
+- Highest Risk Score: 59
+- Blast Radius: 14
+- Critical Systems: 1
+- Suspicious Events: 7
+
+Observed Resources:
+['Data_Lake', 'Admin_Console', 'BI_Tool', 'SIEM']
+
+Observed Actions:
+['sql_query', 'export_data', 'api_call', 'file_access', 'admin_operation']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00085,Marketing,user,13,31,24.846153846153847,0,1,LOW,INC-0085,Suspicious Activity,"
+Incident ID: INC-0085
+
+User: USR00085
+Department: Marketing
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Summary:
+User generated 13 suspicious events.
+
+Highest observed risk score: 31
+
+Blast Radius: 1
+
+Critical Systems Accessible:
+0
+
+Investigation Recommended.
+",No immediate action required,1,"['HRIS', 'PROD_DB', 'Data_Lake', 'Admin_Console', 'BI_Tool', 'File_Share', 'Customer_Vault']","['api_call', 'admin_operation', 'login', 'export_data', 'file_access']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0085
+
+User ID: USR00085
+Department: Marketing
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Metrics:
+- Highest Risk Score: 31
+- Blast Radius: 1
+- Critical Systems: 0
+- Suspicious Events: 13
+
+Observed Resources:
+['HRIS', 'PROD_DB', 'Data_Lake', 'Admin_Console', 'BI_Tool', 'File_Share', 'Customer_Vault']
+
+Observed Actions:
+['api_call', 'admin_operation', 'login', 'export_data', 'file_access']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00086,Engineering,service-account,11,42,32.09090909090909,0,2,LOW,INC-0086,Suspicious Activity,"
+Incident ID: INC-0086
+
+User: USR00086
+Department: Engineering
+Privilege Level: service-account
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Summary:
+User generated 11 suspicious events.
+
+Highest observed risk score: 42
+
+Blast Radius: 2
+
+Critical Systems Accessible:
+0
+
+Investigation Recommended.
+",No immediate action required,1,"['PROD_DB', 'BI_Tool', 'Admin_Console', 'SIEM', 'Data_Lake', 'HRIS', 'Email_Archive']","['export_data', 'login', 'api_call', 'admin_operation', 'sql_query', 'file_access']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0086
+
+User ID: USR00086
+Department: Engineering
+Privilege Level: service-account
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Metrics:
+- Highest Risk Score: 42
+- Blast Radius: 2
+- Critical Systems: 0
+- Suspicious Events: 11
+
+Observed Resources:
+['PROD_DB', 'BI_Tool', 'Admin_Console', 'SIEM', 'Data_Lake', 'HRIS', 'Email_Archive']
+
+Observed Actions:
+['export_data', 'login', 'api_call', 'admin_operation', 'sql_query', 'file_access']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00087,Marketing,power-user,4,33,23.75,1,9,LOW,INC-0087,Suspicious Activity,"
+Incident ID: INC-0087
+
+User: USR00087
+Department: Marketing
+Privilege Level: power-user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Summary:
+User generated 4 suspicious events.
+
+Highest observed risk score: 33
+
+Blast Radius: 9
+
+Critical Systems Accessible:
+1
+
+Investigation Recommended.
+",No immediate action required,1,"['Admin_Console', 'BI_Tool', 'PROD_DB']","['export_data', 'login']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0087
+
+User ID: USR00087
+Department: Marketing
+Privilege Level: power-user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Metrics:
+- Highest Risk Score: 33
+- Blast Radius: 9
+- Critical Systems: 1
+- Suspicious Events: 4
+
+Observed Resources:
+['Admin_Console', 'BI_Tool', 'PROD_DB']
+
+Observed Actions:
+['export_data', 'login']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00088,Engineering,admin,18,52,35.05555555555556,1,13,HIGH,INC-0088,Suspicious Activity,"
+Incident ID: INC-0088
+
+User: USR00088
+Department: Engineering
+Privilege Level: admin
+
+Assessment: Suspicious Activity
+Severity: HIGH
+
+Summary:
+User generated 18 suspicious events.
+
+Highest observed risk score: 52
+
+Blast Radius: 13
+
+Critical Systems Accessible:
+1
+
+Investigation Recommended.
+",Security team review within 24 hours,3,"['Admin_Console', 'GL_System', 'File_Share', 'Email_Archive', 'BI_Tool', 'SIEM']","['login', 'api_call', 'admin_operation', 'file_access', 'sql_query']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0088
+
+User ID: USR00088
+Department: Engineering
+Privilege Level: admin
+
+Assessment: Suspicious Activity
+Severity: HIGH
+
+Metrics:
+- Highest Risk Score: 52
+- Blast Radius: 13
+- Critical Systems: 1
+- Suspicious Events: 18
+
+Observed Resources:
+['Admin_Console', 'GL_System', 'File_Share', 'Email_Archive', 'BI_Tool', 'SIEM']
+
+Observed Actions:
+['login', 'api_call', 'admin_operation', 'file_access', 'sql_query']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00089,Compliance,service-account,7,27,21.428571428571427,0,2,LOW,INC-0089,Suspicious Activity,"
+Incident ID: INC-0089
+
+User: USR00089
+Department: Compliance
+Privilege Level: service-account
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Summary:
+User generated 7 suspicious events.
+
+Highest observed risk score: 27
+
+Blast Radius: 2
+
+Critical Systems Accessible:
+0
+
+Investigation Recommended.
+",No immediate action required,1,"['Customer_Vault', 'SIEM', 'Email_Archive', 'PROD_DB', 'GL_System']","['admin_operation', 'sql_query', 'export_data', 'file_access']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0089
+
+User ID: USR00089
+Department: Compliance
+Privilege Level: service-account
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Metrics:
+- Highest Risk Score: 27
+- Blast Radius: 2
+- Critical Systems: 0
+- Suspicious Events: 7
+
+Observed Resources:
+['Customer_Vault', 'SIEM', 'Email_Archive', 'PROD_DB', 'GL_System']
+
+Observed Actions:
+['admin_operation', 'sql_query', 'export_data', 'file_access']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00090,Finance,admin,14,77,58.57142857142857,2,17,CRITICAL,INC-0090,Potential Data Exfiltration,"
+Incident ID: INC-0090
+
+User: USR00090
+Department: Finance
+Privilege Level: admin
+
+Assessment: Potential Data Exfiltration
+Severity: CRITICAL
+
+Summary:
+User generated 14 suspicious events.
+
+Highest observed risk score: 77
+
+Blast Radius: 17
+
+Critical Systems Accessible:
+2
+
+Investigation Recommended.
+",Immediate investigation and temporary access review,4,"['PROD_DB', 'BI_Tool', 'Data_Lake', 'GL_System', 'HRIS', 'Email_Archive', 'SIEM', 'Customer_Vault']","['admin_operation', 'sql_query', 'export_data', 'api_call', 'file_access']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0090
+
+User ID: USR00090
+Department: Finance
+Privilege Level: admin
+
+Assessment: Potential Data Exfiltration
+Severity: CRITICAL
+
+Metrics:
+- Highest Risk Score: 77
+- Blast Radius: 17
+- Critical Systems: 2
+- Suspicious Events: 14
+
+Observed Resources:
+['PROD_DB', 'BI_Tool', 'Data_Lake', 'GL_System', 'HRIS', 'Email_Archive', 'SIEM', 'Customer_Vault']
+
+Observed Actions:
+['admin_operation', 'sql_query', 'export_data', 'api_call', 'file_access']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+","**Incident Analysis: INC-0090**
+
+**1. Executive Summary**
+A critical security incident, INC-0090, involving User USR00090 (Finance, admin privileges), has been identified with a high likelihood of data exfiltration. The incident demonstrates a significant risk profile (Risk Score: 77) affecting multiple critical systems including `PROD_DB`, `GL_System`, `HRIS`, `Customer_Vault`, and concerningly, the `SIEM`. Observed actions include `admin_operation`, `sql_query`, `export_data`, `api_call`, and `file_access`, strongly indicative of a deliberate attempt to extract sensitive organizational data. The scope involves 17 systems and 14 suspicious events, demanding immediate containment and forensic investigation.
+
+**2. Evidence and Indicators**
+*   **User Context:** User USR00090 from the Finance department, possessing administrative privileges, executed suspicious activities.
+*   **Observed Actions:**
+    *   `admin_operation`: Leveraging elevated privileges for unauthorized actions.
+    *   `sql_query`: Direct querying of sensitive databases, including `PROD_DB` and `GL_System`.
+    *   `export_data`: Explicit command or function used to extract data from `Data_Lake`, `BI_Tool`, and `Customer_Vault`.
+    *   `api_call`: Programmatic access to resources, potentially to bypass traditional controls or automate data extraction.
+    *   `file_access`: Accessing files on systems like `HRIS` and `Email_Archive`, possibly for staging or direct exfiltration.
+*   **Affected Resources:** Unauthorized access and data operations on high-value targets:
+    *   Financial Data: `PROD_DB`, `GL_System`, `BI_Tool`.
+    *   Sensitive PII/Customer Data: `HRIS`, `Customer_Vault`, `Email_Archive`.
+    *   Infrastructure/Security: `Data_Lake`, `SIEM` (access to SIEM logs is a critical indicator of an attempt to obscure activity or understand security posture).
+*   **Metrics:** High Risk Score (77), Blast Radius (17 systems), and multiple Suspicious Events (14) confirm the severity and scope.
+
+**3. Potential Business Impact**
+*   **Financial Loss:** Direct financial theft, competitive disadvantage through intellectual property loss, and significant regulatory fines (e.g., GDPR, SOX, PCI-DSS) due to data breach.
+*   **Reputational Damage:** Severe damage to customer trust, investor confidence, and public image, potentially leading to loss of business.
+*   **Legal & Regulatory Consequences:** Lawsuits from affected parties, enforcement actions from regulatory bodies, and mandatory breach notification requirements.
+*   **Operational Disruption:** Potential for data integrity issues if data was manipulated prior to exfiltration, and the diversion of resources for incident response and recovery.
+*   **Insider Threat Implications:** Erodes internal trust and highlights potential vulnerabilities in privileged access management and insider threat detection programs.
+*   **Compromise of Security Controls:** Access to the `SIEM` could indicate an attempt to disable logging, delete evidence, or gain insight into security monitoring capabilities, hindering future detection and response.
+
+**4. Recommended Remediation Actions**
+
+**Containment:**
+*   Immediately disable and isolate user account USR00090.
+*   Block all external network connections from systems directly associated with the suspected exfiltration, if technically feasible without impacting critical services.
+*   Isolate or snapshot affected critical systems (`PROD_DB`, `GL_System`, `HRIS`, `Customer_Vault`) for forensic analysis.
+
+**Eradication:**
+*   Conduct comprehensive forensic analysis on all accessed resources to determine the full scope of exfiltrated data, method of exfiltration, and any lateral movement.
+*   Review and revoke any unauthorized administrative privileges or API keys used by USR00090 or associated accounts.
+*   Identify and remediate the root cause of the unauthorized access (e.g., compromised credentials, insider threat, misconfigured permissions).
+*   Verify the integrity of SIEM logs and configurations for tampering.
+
+**Recovery:**
+*   Restore any potentially compromised or tampered data from known good backups, if applicable.
+*   Implement enhanced monitoring on all affected systems and for all privileged accounts, specifically for data egress and unusual queries/exports.
+*   Communicate internally with legal, HR, and senior management. Prepare for potential external breach notification.
+
+**Proactive Measures:**
+*   Implement Data Loss Prevention (DLP) solutions to monitor and block sensitive data exfiltration.
+*   Strengthen Privileged Access Management (PAM) controls, enforce Two-Factor Authentication (2FA) for all administrative accounts, and implement Just-In-Time (JIT) access.
+*   Review and refine access control policies, particularly for Finance department users accessing non-Finance critical systems.
+*   Enhance Insider Threat detection capabilities and conduct regular security awareness training, emphasizing data handling policies.
+
+**5. Priority Level**
+**CRITICAL (P1)**
+
+This incident represents an active and highly successful data exfiltration attempt on core organizational data by an administrative user, indicating an advanced insider threat or sophisticated account compromise. The access to the SIEM elevates the urgency due to potential tampering with audit logs and impact on future detection capabilities. Immediate and decisive action is required to contain the threat and mitigate further damage."
+USR00091,Support,power-user,9,45,34.888888888888886,2,12,MEDIUM,INC-0091,Critical Asset Exposure,"
+Incident ID: INC-0091
+
+User: USR00091
+Department: Support
+Privilege Level: power-user
+
+Assessment: Critical Asset Exposure
+Severity: MEDIUM
+
+Summary:
+User generated 9 suspicious events.
+
+Highest observed risk score: 45
+
+Blast Radius: 12
+
+Critical Systems Accessible:
+2
+
+Investigation Recommended.
+",Monitor and validate business justification,2,"['HRIS', 'File_Share', 'PROD_DB', 'Data_Lake', 'GL_System', 'Admin_Console', 'Email_Archive', 'BI_Tool']","['admin_operation', 'api_call', 'export_data', 'sql_query', 'file_access']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0091
+
+User ID: USR00091
+Department: Support
+Privilege Level: power-user
+
+Assessment: Critical Asset Exposure
+Severity: MEDIUM
+
+Metrics:
+- Highest Risk Score: 45
+- Blast Radius: 12
+- Critical Systems: 2
+- Suspicious Events: 9
+
+Observed Resources:
+['HRIS', 'File_Share', 'PROD_DB', 'Data_Lake', 'GL_System', 'Admin_Console', 'Email_Archive', 'BI_Tool']
+
+Observed Actions:
+['admin_operation', 'api_call', 'export_data', 'sql_query', 'file_access']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00092,IT,user,17,38,24.176470588235293,1,5,LOW,INC-0092,Suspicious Activity,"
+Incident ID: INC-0092
+
+User: USR00092
+Department: IT
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Summary:
+User generated 17 suspicious events.
+
+Highest observed risk score: 38
+
+Blast Radius: 5
+
+Critical Systems Accessible:
+1
+
+Investigation Recommended.
+",No immediate action required,1,"['Admin_Console', 'GL_System', 'BI_Tool', 'File_Share', 'PROD_DB', 'Customer_Vault', 'SIEM', 'HRIS', 'Data_Lake']","['export_data', 'login', 'api_call', 'file_access', 'admin_operation', 'sql_query']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0092
+
+User ID: USR00092
+Department: IT
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Metrics:
+- Highest Risk Score: 38
+- Blast Radius: 5
+- Critical Systems: 1
+- Suspicious Events: 17
+
+Observed Resources:
+['Admin_Console', 'GL_System', 'BI_Tool', 'File_Share', 'PROD_DB', 'Customer_Vault', 'SIEM', 'HRIS', 'Data_Lake']
+
+Observed Actions:
+['export_data', 'login', 'api_call', 'file_access', 'admin_operation', 'sql_query']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00093,Sales,user,18,43,34.94444444444444,1,5,MEDIUM,INC-0093,Suspicious Activity,"
+Incident ID: INC-0093
+
+User: USR00093
+Department: Sales
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Summary:
+User generated 18 suspicious events.
+
+Highest observed risk score: 43
+
+Blast Radius: 5
+
+Critical Systems Accessible:
+1
+
+Investigation Recommended.
+",Monitor and validate business justification,2,"['Customer_Vault', 'HRIS', 'SIEM', 'File_Share', 'BI_Tool', 'Data_Lake', 'PROD_DB', 'Admin_Console']","['login', 'api_call', 'file_access', 'admin_operation', 'sql_query', 'export_data']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0093
+
+User ID: USR00093
+Department: Sales
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Metrics:
+- Highest Risk Score: 43
+- Blast Radius: 5
+- Critical Systems: 1
+- Suspicious Events: 18
+
+Observed Resources:
+['Customer_Vault', 'HRIS', 'SIEM', 'File_Share', 'BI_Tool', 'Data_Lake', 'PROD_DB', 'Admin_Console']
+
+Observed Actions:
+['login', 'api_call', 'file_access', 'admin_operation', 'sql_query', 'export_data']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00094,Sales,user,14,36,19.857142857142858,0,1,LOW,INC-0094,Suspicious Activity,"
+Incident ID: INC-0094
+
+User: USR00094
+Department: Sales
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Summary:
+User generated 14 suspicious events.
+
+Highest observed risk score: 36
+
+Blast Radius: 1
+
+Critical Systems Accessible:
+0
+
+Investigation Recommended.
+",No immediate action required,1,"['Customer_Vault', 'PROD_DB', 'HRIS', 'Email_Archive', 'Admin_Console', 'SIEM', 'File_Share', 'Data_Lake', 'GL_System']","['api_call', 'login', 'sql_query', 'admin_operation', 'export_data']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0094
+
+User ID: USR00094
+Department: Sales
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Metrics:
+- Highest Risk Score: 36
+- Blast Radius: 1
+- Critical Systems: 0
+- Suspicious Events: 14
+
+Observed Resources:
+['Customer_Vault', 'PROD_DB', 'HRIS', 'Email_Archive', 'Admin_Console', 'SIEM', 'File_Share', 'Data_Lake', 'GL_System']
+
+Observed Actions:
+['api_call', 'login', 'sql_query', 'admin_operation', 'export_data']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00095,HR,user,12,38,19.916666666666668,1,5,LOW,INC-0095,Suspicious Activity,"
+Incident ID: INC-0095
+
+User: USR00095
+Department: HR
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Summary:
+User generated 12 suspicious events.
+
+Highest observed risk score: 38
+
+Blast Radius: 5
+
+Critical Systems Accessible:
+1
+
+Investigation Recommended.
+",No immediate action required,1,"['BI_Tool', 'SIEM', 'PROD_DB', 'HRIS', 'Admin_Console']","['api_call', 'file_access', 'admin_operation', 'export_data', 'login']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0095
+
+User ID: USR00095
+Department: HR
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Metrics:
+- Highest Risk Score: 38
+- Blast Radius: 5
+- Critical Systems: 1
+- Suspicious Events: 12
+
+Observed Resources:
+['BI_Tool', 'SIEM', 'PROD_DB', 'HRIS', 'Admin_Console']
+
+Observed Actions:
+['api_call', 'file_access', 'admin_operation', 'export_data', 'login']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00096,Operations,service-account,13,39,18.153846153846153,0,1,LOW,INC-0096,Suspicious Activity,"
+Incident ID: INC-0096
+
+User: USR00096
+Department: Operations
+Privilege Level: service-account
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Summary:
+User generated 13 suspicious events.
+
+Highest observed risk score: 39
+
+Blast Radius: 1
+
+Critical Systems Accessible:
+0
+
+Investigation Recommended.
+",No immediate action required,1,"['HRIS', 'Admin_Console', 'SIEM', 'BI_Tool', 'Email_Archive', 'Customer_Vault', 'Data_Lake']","['export_data', 'api_call', 'login', 'sql_query', 'file_access', 'admin_operation']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0096
+
+User ID: USR00096
+Department: Operations
+Privilege Level: service-account
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Metrics:
+- Highest Risk Score: 39
+- Blast Radius: 1
+- Critical Systems: 0
+- Suspicious Events: 13
+
+Observed Resources:
+['HRIS', 'Admin_Console', 'SIEM', 'BI_Tool', 'Email_Archive', 'Customer_Vault', 'Data_Lake']
+
+Observed Actions:
+['export_data', 'api_call', 'login', 'sql_query', 'file_access', 'admin_operation']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00097,IT,user,13,37,29.846153846153847,0,2,LOW,INC-0097,Suspicious Activity,"
+Incident ID: INC-0097
+
+User: USR00097
+Department: IT
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Summary:
+User generated 13 suspicious events.
+
+Highest observed risk score: 37
+
+Blast Radius: 2
+
+Critical Systems Accessible:
+0
+
+Investigation Recommended.
+",No immediate action required,1,"['GL_System', 'HRIS', 'Customer_Vault', 'Email_Archive', 'Admin_Console', 'BI_Tool', 'Data_Lake']","['admin_operation', 'sql_query', 'file_access', 'export_data', 'login', 'api_call']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0097
+
+User ID: USR00097
+Department: IT
+Privilege Level: user
+
+Assessment: Suspicious Activity
+Severity: LOW
+
+Metrics:
+- Highest Risk Score: 37
+- Blast Radius: 2
+- Critical Systems: 0
+- Suspicious Events: 13
+
+Observed Resources:
+['GL_System', 'HRIS', 'Customer_Vault', 'Email_Archive', 'Admin_Console', 'BI_Tool', 'Data_Lake']
+
+Observed Actions:
+['admin_operation', 'sql_query', 'file_access', 'export_data', 'login', 'api_call']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00098,Compliance,power-user,13,60,36.92307692307692,1,9,HIGH,INC-0098,Suspicious Activity,"
+Incident ID: INC-0098
+
+User: USR00098
+Department: Compliance
+Privilege Level: power-user
+
+Assessment: Suspicious Activity
+Severity: HIGH
+
+Summary:
+User generated 13 suspicious events.
+
+Highest observed risk score: 60
+
+Blast Radius: 9
+
+Critical Systems Accessible:
+1
+
+Investigation Recommended.
+",Security team review within 24 hours,3,"['BI_Tool', 'Customer_Vault', 'GL_System', 'Data_Lake', 'Email_Archive', 'File_Share', 'Admin_Console', 'SIEM']","['api_call', 'sql_query', 'login', 'admin_operation', 'export_data', 'file_access']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0098
+
+User ID: USR00098
+Department: Compliance
+Privilege Level: power-user
+
+Assessment: Suspicious Activity
+Severity: HIGH
+
+Metrics:
+- Highest Risk Score: 60
+- Blast Radius: 9
+- Critical Systems: 1
+- Suspicious Events: 13
+
+Observed Resources:
+['BI_Tool', 'Customer_Vault', 'GL_System', 'Data_Lake', 'Email_Archive', 'File_Share', 'Admin_Console', 'SIEM']
+
+Observed Actions:
+['api_call', 'sql_query', 'login', 'admin_operation', 'export_data', 'file_access']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",
+USR00099,Marketing,service-account,8,40,24.875,1,5,MEDIUM,INC-0099,Suspicious Activity,"
+Incident ID: INC-0099
+
+User: USR00099
+Department: Marketing
+Privilege Level: service-account
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Summary:
+User generated 8 suspicious events.
+
+Highest observed risk score: 40
+
+Blast Radius: 5
+
+Critical Systems Accessible:
+1
+
+Investigation Recommended.
+",Monitor and validate business justification,2,"['PROD_DB', 'Email_Archive', 'GL_System', 'File_Share', 'Data_Lake']","['admin_operation', 'sql_query', 'export_data', 'login']","
+You are a Senior SOC Analyst.
+
+Analyze the following security incident.
+
+Incident ID: INC-0099
+
+User ID: USR00099
+Department: Marketing
+Privilege Level: service-account
+
+Assessment: Suspicious Activity
+Severity: MEDIUM
+
+Metrics:
+- Highest Risk Score: 40
+- Blast Radius: 5
+- Critical Systems: 1
+- Suspicious Events: 8
+
+Observed Resources:
+['PROD_DB', 'Email_Archive', 'GL_System', 'File_Share', 'Data_Lake']
+
+Observed Actions:
+['admin_operation', 'sql_query', 'export_data', 'login']
+
+Generate:
+
+1. Executive Summary
+2. Evidence and Indicators
+3. Potential Business Impact
+4. Recommended Remediation Actions
+5. Priority Level
+
+Use concise professional SOC language.
+",

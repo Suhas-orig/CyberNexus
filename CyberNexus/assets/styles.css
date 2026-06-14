@@ -1,0 +1,268 @@
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+
+:root{
+    --green:#00ff88;
+    --dark:#050505;
+    --panel:#0a0f0d;
+    --border:#00ff88;
+    --red:#ff4d4d;
+    --orange:#ffb347;
+}
+
+/* ===========================================================
+   GLOBAL
+=========================================================== */
+
+html,
+body,
+[class*="css"]{
+    font-family:'Share Tech Mono',monospace;
+}
+
+.stApp{
+    background:
+        radial-gradient(circle at top,#07130d 0%,#050505 70%);
+    color:var(--green);
+}
+
+/* ===========================================================
+   SIDEBAR
+=========================================================== */
+
+section[data-testid="stSidebar"]{
+
+    background:#020202;
+    border-right:1px solid var(--green);
+
+    box-shadow:
+        0 0 18px rgba(0,255,136,.18);
+
+}
+
+section[data-testid="stSidebar"] *{
+    color:var(--green)!important;
+}
+
+/* ===========================================================
+   HEADERS
+=========================================================== */
+
+h1{
+
+    color:var(--green)!important;
+
+    font-size:42px;
+
+    letter-spacing:3px;
+
+    text-shadow:
+        0 0 10px var(--green),
+        0 0 25px rgba(0,255,136,.4);
+
+}
+
+h2,h3,h4{
+
+    color:var(--green)!important;
+
+    text-shadow:
+        0 0 8px rgba(0,255,136,.4);
+
+}
+
+p,
+span,
+label{
+    color:var(--green)!important;
+}
+
+/* ===========================================================
+   METRIC CARDS
+=========================================================== */
+
+div[data-testid="stMetric"]{
+
+    background:var(--panel);
+
+    border:1px solid var(--border);
+
+    border-radius:12px;
+
+    padding:18px;
+
+    box-shadow:
+        0 0 15px rgba(0,255,136,.18);
+
+    transition:.25s;
+
+}
+
+div[data-testid="stMetric"]:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+        0 0 30px rgba(0,255,136,.45);
+
+}
+
+/* ===========================================================
+   BUTTONS
+=========================================================== */
+
+.stButton>button{
+
+    background:#08120d;
+
+    color:var(--green);
+
+    border:1px solid var(--green);
+
+    border-radius:8px;
+
+    transition:.25s;
+
+}
+
+.stButton>button:hover{
+
+    background:var(--green);
+
+    color:#000;
+
+    box-shadow:
+        0 0 20px rgba(0,255,136,.45);
+
+}
+
+/* ===========================================================
+   SELECT BOX
+=========================================================== */
+
+.stSelectbox{
+
+    border-radius:8px;
+
+}
+
+/* ===========================================================
+   TABLES
+=========================================================== */
+
+[data-testid="stDataFrame"]{
+
+    border:1px solid var(--green);
+
+    border-radius:10px;
+
+    overflow:hidden;
+
+    box-shadow:
+        0 0 20px rgba(0,255,136,.18);
+
+}
+
+/* ===========================================================
+   CODE BLOCKS
+=========================================================== */
+
+.stCodeBlock{
+
+    border:1px solid var(--green);
+
+    border-radius:10px;
+
+    box-shadow:
+        0 0 18px rgba(0,255,136,.18);
+
+}
+
+/* ===========================================================
+   INFO BOXES
+=========================================================== */
+
+div[data-baseweb="notification"]{
+
+    border-left:4px solid var(--green);
+
+    background:#08120d;
+
+}
+
+/* ===========================================================
+   DIVIDER
+=========================================================== */
+
+hr{
+
+    border:1px solid rgba(0,255,136,.25);
+
+}
+
+/* ===========================================================
+   SCROLLBAR
+=========================================================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--green);
+
+    border-radius:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#020202;
+
+}
+
+/* ===========================================================
+   CURSOR
+=========================================================== */
+
+@keyframes blink{
+
+0%{opacity:1;}
+
+50%{opacity:0;}
+
+100%{opacity:1;}
+
+}
+
+.cursor{
+
+    animation:blink 1s infinite;
+
+}
+
+@keyframes cursor{
+
+0%{opacity:1;}
+
+50%{opacity:0;}
+
+100%{opacity:1;}
+
+}
+
+.cursor{
+
+display:inline-block;
+
+width:12px;
+
+height:22px;
+
+background:#00ff88;
+
+animation:cursor 1s infinite;
+
+}
